@@ -1,64 +1,67 @@
 """
-fetch_eps.py
+fetch_eps.py  (v5 - LIGHT CAPITAL / FCF 5 TAHUN)
 Dijalankan oleh GitHub Actions (bukan Apps Script) - IP GitHub Actions gak
 kena block "Undeclared Automated Tool" kayak IP Apps Script.
 
 Alur:
-1. Baca tickers.txt (list ticker BB Screener).
-2. Ambil CIK tiap ticker dari mirror jadchaar/sec-cik-mapper (sama sumber
-   yang dipakai Apps Script buat CIK Map).
-3. Buat tiap ticker, fetch EPS 5 tahun + Revenue 5 tahun dari SEC EDGAR
-   companyconcept API.
-4. Skip ticker yang udah di-cache dan masih fresh (<30 hari) - biar gak
-   fetch ulang semua ticker tiap hari, cuma yang baru/basi aja.
+1. Baca tickers.txt (list ticker BB Screener) + auto-sync dari Google Sheet.
+2. Ambil CIK tiap ticker dari mirror jadchaar/sec-cik-mapper.
+3. Buat tiap ticker, fetch dari SEC EDGAR companyconcept API:
+   - EPS 5 tahun (avgEPS5Y)
+   - Revenue 5 tahun (multi-tag, digabung) -> revenueCAGR5Y
+   - Operating Cash Flow, Capex, capitalized software 5 tahun -> metrik FCF
+4. Skip ticker yang udah di-cache, masih fresh (<30 hari) DAN schema-nya
+   sama dengan SCHEMA_VERSION sekarang.
 5. Simpan semua hasil ke eps_cache.json di root repo.
 
 PENTING: ganti CONTACT_EMAIL di bawah ke email asli kamu sebelum commit.
-SEC EDGAR mewajibkan User-Agent berisi identitas asli (kebijakan resmi
-mereka, bukan proteksi tambahan dari kita).
+SEC EDGAR mewajibkan User-Agent berisi identitas asli.
 
 ============================================================
-FIX v2 (lihat CATATAN BUG di bawah) - Revenue CAGR 5Y ngaco
+v5 - LIGHT CAPITAL / FCF (BARU)
 ============================================================
-BUG LAMA: `years = len(sorted_asc) - 1` menghitung JUMLAH DATA POINT,
-bukan rentang tahun kalender sebenarnya. Kalau tag "Revenues" di SEC
-punya gap (perusahaan pindah tag pelaporan, contoh umum: dari "Revenues"
-ke "RevenueFromContractWithCustomerExcludingAssessedTax" sekitar
-2018-2019), hasilnya cuma 2 data point valid padahal jaraknya beneran
-5-6 tahun kalender. years dihitung "1" padahal harusnya "5-6" -> growth
-5 tahun ke-kompres jadi growth 1 tahun -> CAGR meledak jadi ratusan/
-ribuan persen (ini penyebab APP=4908%, LHX=664%, dll di screenshot).
+Tujuan: BB Screener bisa nampilin data free cash flow per ticker, biar
+gak perlu cek FCF satu-satu secara manual dari 10 kandidat.
 
-FIX: years dihitung dari SELISIH fy (fiscal year) beneran antara titik
-tertua & terbaru, bukan dari jumlah titik data. Ditambah sanity cap:
-kalau hasil CAGR masih implausible (>150% atau <-90%), di-set None +
-di-flag di reason, daripada lolos ke sheet sebagai angka ngaco.
+Yang ditambah di tiap entry eps_cache.json:
+  "schema": 5
+  "fcf": {
+      "latestFY", "years", "fcfLatestM" ($ juta), "fcfSeriesM" (oldest->newest),
+      "capexPctAvg5Y"   : rata-rata (capex + capitalized software) / revenue, 5 tahun
+      "fcfMarginLatest" : FCF / revenue tahun fiskal terakhir (%)
+      "fcfMarginAvg5Y"  : rata-rata FCF margin 5 tahun (%)
+      "fcfCAGR5Y"       : CAGR FCF (None kalau titik awal/akhir <= 0)
+      "fcfUpYears"      : berapa kali FCF naik YoY (dari fcfYoYCount perbandingan)
+      "fcfYoYCount"     : jumlah perbandingan YoY (4 untuk 5 tahun data)
+      "fcfAllPositive"  : FCF positif di semua tahun
+      "fcfMaxDropPct"   : penurunan YoY terbesar (%), 0 kalau gak pernah turun
+      "fcfLatestGtOldest": FCF terakhir > FCF 5 tahun lalu
+  }
+  atau "fcf": null + "fcfReason" kalau data gak cukup (jujur N/A, gak ditebak).
+
+Definisi:  FCF = Operating Cash Flow - Capex (PP&E) - capitalized software.
+Data dari 10-K TAHUNAN -> yang dipakai tahun fiskal terakhir, BUKAN TTM.
+Threshold light-capital (Capex<=5%, FCF margin>=15%, dst) sengaja TIDAK
+ditaruh di sini - ada di Apps Script (LIGHT_CAP_CONFIG), biar bisa di-tune
+tanpa fetch ulang.
+
+Revenue sekarang di-fetch multi-tag lalu digabung per tanggal akhir periode
+(Revenues, RevenueFromContractWithCustomer..., SalesRevenueNet, dst). Ini
+sekalian memperbaiki masalah gap tag-switching di revenueCAGR5Y: angka CAGR
+beberapa ticker bisa berubah dibanding versi sebelumnya (lebih benar).
+
+SCHEMA_VERSION: kalau entry di cache belum punya schema yang sama, dia
+dianggap basi dan di-fetch ulang walau umurnya <30 hari. Run pertama setelah
+upgrade ini akan lebih lama (3-4x panggilan SEC per ticker) - normal.
 ============================================================
 
 ============================================================
-FIX v3 - AUTO TICKER SYNC (gak perlu edit tickers.txt manual lagi)
-============================================================
-Sebelumnya: ticker baru yang lolos gate BB Screener harus ditambahin
-MANUAL ke tickers.txt via GitHub web UI tiap kali ada kandidat baru.
-
-SEKARANG: load_tickers() narik daftar Symbol OTOMATIS dari tab
-BB_SCREENER_ANALYSIS di Google Sheets (via fitur "Publish to web" jadi
-CSV - link publik read-only, gak butuh API key/token). tickers.txt masih
-dipertahankan sebagai watchlist TAMBAHAN manual (opsional, misal mau
-selalu track ticker tertentu meski belum tentu lolos gate) - hasil akhir
-adalah gabungan (union) keduanya, di-dedupe.
-
-SETUP SEKALI (di Google Sheets):
-1. File > Share > Publish to web
-2. Pilih sheet "BB_SCREENER_ANALYSIS" (bukan "Entire Document")
-3. Format: Comma-separated values (.csv)
-4. Klik Publish, copy link yang muncul
-5. Paste link itu ke SHEET_CSV_URL di bawah, commit ke repo
-
-CATATAN PRIVASI: link publish-to-web itu PUBLIK - siapa aja yang punya
-link bisa lihat isi kolom (symbol, skor, dll), meski gak ke-index Google
-search. Kalau data ini sensitif, jangan pakai cara ini - tetap manual
-edit tickers.txt aja.
+FIX v2 - Revenue CAGR 5Y ngaco (years dihitung dari selisih fy beneran,
+bukan jumlah titik data) + sanity cap >150% / <-90% -> None.
+FIX v3 - AUTO TICKER SYNC dari Google Sheet (Publish to web, CSV).
+FIX v4 - dedup berdasarkan END DATE periode aktual (bukan field "fy"
+filing) + filter periode 340-380 hari (full-year saja).
+(Detail lengkap ada di riwayat repo sebelumnya.)
 ============================================================
 """
 
@@ -76,24 +79,46 @@ USER_AGENT = f"BOS-Indonesia-Research {CONTACT_EMAIL}"
 CIK_MAP_URL = "https://raw.githubusercontent.com/jadchaar/sec-cik-mapper/main/mappings/stocks/ticker_to_cik.json"
 COMPANYCONCEPT_BASE = "https://data.sec.gov/api/xbrl/companyconcept"
 LOOKBACK_YEARS = 5
+HISTORY_FETCH_LIMIT = 8      # ambil lebih dari 5 titik per tag, buffer kalau ada tahun bolong
 REFRESH_DAYS = 30
 CALL_DELAY_SEC = 0.35
 MAX_RETRIES = 3
 
-# FIX v3: GANTI link ini ke link "Publish to web" (CSV) dari tab
-# BB_SCREENER_ANALYSIS di Sheets kamu. Biarkan string kosong "" kalau
-# belum di-setup - fetch_eps.py bakal fallback ke tickers.txt doang.
+SCHEMA_VERSION = 5           # naikin angka ini kalau struktur entry berubah -> paksa fetch ulang
+STALE_DAYS = 460             # data tahun fiskal terakhir lebih tua dari ini = basi
+END_MATCH_TOL_DAYS = 10      # toleransi pencocokan tanggal akhir periode antar tag
+
 SHEET_CSV_URL = ""  # contoh: "https://docs.google.com/spreadsheets/d/e/2PACX-.../pub?gid=0&single=true&output=csv"
 
-# FIX v2: sanity cap buat Revenue CAGR - di atas ini dianggap implausible
-# buat perusahaan market cap $10B+ (gate BB Screener), kemungkinan besar
-# artefak gap data/tag switching, bukan growth beneran.
 MAX_PLAUSIBLE_CAGR_PCT = 150
 MIN_PLAUSIBLE_CAGR_PCT = -90
-MIN_YEAR_SPAN = 2  # minimal rentang 2 tahun kalender biar CAGR ada artinya
+MIN_YEAR_SPAN = 2
 
 OUTPUT_FILE = "eps_cache.json"
 TICKERS_FILE = "tickers.txt"
+
+# Urutan tag = prioritas. Tahun yang sama diambil dari tag pertama yang punya data,
+# tag berikutnya cuma ngisi tahun yang bolong (perusahaan pindah tag pelaporan).
+REVENUE_TAGS = [
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "RevenueFromContractWithCustomerIncludingAssessedTax",
+    "SalesRevenueNet",
+    "SalesRevenueGoodsNet",
+]
+OCF_TAGS = [
+    "NetCashProvidedByUsedInOperatingActivities",
+    "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+]
+CAPEX_TAGS = [
+    "PaymentsToAcquirePropertyPlantAndEquipment",
+    "PaymentsToAcquireProductiveAssets",
+    "PaymentsForCapitalImprovements",
+]
+SOFTWARE_CAPEX_TAGS = [
+    "PaymentsToDevelopSoftware",
+    "PaymentsForSoftware",
+]
 
 
 def http_get_json(url, retries=MAX_RETRIES):
@@ -129,9 +154,8 @@ def load_tickers_from_txt():
 
 
 def load_tickers_from_sheet():
-    """FIX v3: narik daftar Symbol dari link Publish-to-web (CSV) tab
-    BB_SCREENER_ANALYSIS. Return [] kalau SHEET_CSV_URL kosong atau gagal
-    fetch - gak bikin seluruh workflow gagal, cuma fallback ke tickers.txt."""
+    """Narik daftar Symbol dari link Publish-to-web (CSV) tab BB_SCREENER_ANALYSIS.
+    Return [] kalau SHEET_CSV_URL kosong atau gagal fetch."""
     if not SHEET_CSV_URL:
         return []
     req = urllib.request.Request(SHEET_CSV_URL, headers={"User-Agent": USER_AGENT})
@@ -179,7 +203,10 @@ def load_existing_cache():
 
 
 def is_fresh(entry):
+    """Fresh = umur <30 hari DAN schema sama dengan SCHEMA_VERSION sekarang."""
     if not entry or "lastFetched" not in entry:
+        return False
+    if entry.get("schema") != SCHEMA_VERSION:
         return False
     try:
         last = datetime.fromisoformat(entry["lastFetched"].replace("Z", "+00:00"))
@@ -189,27 +216,11 @@ def is_fresh(entry):
     return age_days < REFRESH_DAYS
 
 
-def fetch_concept_history(cik, tag):
+def fetch_concept_history(cik, tag, limit=LOOKBACK_YEARS):
     """
-    FIX v4 (lihat CATATAN BUG di bawah): dedup sekarang berdasarkan periode
-    AKTUAL data (end date), bukan field "fy" dari SEC.
-
-    CATATAN BUG (root cause avgEPS5Y APP jadi 0.066 padahal harusnya ~2.97):
-    Field "fy" dari SEC itu BUKAN "tahun yang direpresentasikan data ini" -
-    itu "tahun fiskal FILING/DOKUMEN yang memuat data ini". Satu 10-K
-    biasa lapor 2-3 tahun EPS sekaligus (tahun berjalan + tahun
-    pembanding), dan SEMUA angka itu ditag "fy" yang SAMA (fy filing-nya),
-    walau "start"/"end" masing-masing beda tahun. Dedup lama
-    (`by_fy = {}; by_fy[p["fy"]] = p`) cuma nyimpen SATU dari 2-3 angka
-    itu per "fy" - dan yang ke-simpen tergantung urutan acak di response
-    JSON, bisa aja malah nyimpen angka comparative dari tahun lama yang
-    EPS-nya jauh lebih kecil (persis pola yang bikin avgEPS5Y APP jadi
-    0.066 - ke-drag angka-angka kecil dari tahun awal APP publik).
-
-    FIX: key dedup pakai "end" date (tanggal akhir periode aktual), bukan
-    "fy". Ditambah filter panjang periode ~340-380 hari biar cuma ambil
-    data yang beneran full-year (bukan interim/partial yang ke-tag form
-    10-K karena alasan lain).
+    Ambil data TAHUNAN (10-K, periode 340-380 hari) satu tag us-gaap.
+    Dedup berdasarkan END DATE periode aktual (bukan field "fy" filing) -
+    lihat FIX v4. Return (list[{fy,val,end}] terbaru dulu, reason_if_none).
     """
     cik_padded = str(cik).zfill(10)
     url = f"{COMPANYCONCEPT_BASE}/CIK{cik_padded}/us-gaap/{tag}.json"
@@ -240,30 +251,172 @@ def fetch_concept_history(cik, tag):
     if not annual:
         return None, "no_annual_data"
 
-    # FIX v4: dedup by ACTUAL period end date, bukan "fy" filing.
     by_end = {}
     for p in annual:
         key = p["end"]
         if key not in by_end or p["filed"] > by_end[key]["filed"]:
             by_end[key] = p
 
-    sorted_points = sorted(by_end.values(), key=lambda p: p["end"], reverse=True)[:LOOKBACK_YEARS]
+    sorted_points = sorted(by_end.values(), key=lambda p: p["end"], reverse=True)[:limit]
     return [{"fy": int(p["end"][:4]), "val": p["val"], "end": p["end"]} for p in sorted_points], None
+
+
+# ----------------------------------------------------------------------------
+# v5: helper gabung multi-tag + pencocokan antar series
+# ----------------------------------------------------------------------------
+def find_near_key(d, end, tol_days=END_MATCH_TOL_DAYS):
+    """Cari key di dict d (key = 'YYYY-MM-DD') yang tanggalnya dekat 'end'."""
+    if end in d:
+        return end
+    d0 = datetime.fromisoformat(end)
+    for k in d:
+        if abs((datetime.fromisoformat(k) - d0).days) <= tol_days:
+            return k
+    return None
+
+
+def is_recent(merged):
+    if not merged:
+        return False
+    latest = max(datetime.fromisoformat(k) for k in merged)
+    return (datetime.now() - latest).days <= STALE_DAYS
+
+
+def fetch_merged_history(cik, tags, limit=HISTORY_FETCH_LIMIT, stop_on_first=False):
+    """
+    Coba tag satu per satu, gabung per tanggal akhir periode. Tahun yang sama
+    diambil dari tag berprioritas lebih tinggi. Berhenti kalau udah >=5 titik
+    DAN yang terbaru masih recent (kalau cuma dapat data lama dari tag lama,
+    lanjut coba tag berikutnya - ini kasus tag-switching).
+    Return list[{fy,val,end}] terbaru dulu, atau None kalau gak ada data sama sekali.
+    """
+    merged = {}
+    for tag in tags:
+        pts, _reason = fetch_concept_history(cik, tag, limit=limit)
+        time.sleep(CALL_DELAY_SEC)
+        if not pts:
+            continue
+        for p in pts:
+            if find_near_key(merged, p["end"]) is None:
+                merged[p["end"]] = p
+        if stop_on_first:
+            break
+        if len(merged) >= LOOKBACK_YEARS and is_recent(merged):
+            break
+    if not merged:
+        return None
+    return sorted(merged.values(), key=lambda p: p["end"], reverse=True)[:limit]
+
+
+def to_end_map(points):
+    return {p["end"]: p["val"] for p in (points or [])}
+
+
+def lookup_by_end(end_map, end, tol_days=END_MATCH_TOL_DAYS):
+    k = find_near_key(end_map, end, tol_days)
+    return end_map[k] if k is not None else None
+
+
+def compute_fcf_metrics(ocf_pts, capex_pts, sw_pts, rev_pts):
+    """
+    FCF = OCF - Capex(PP&E) - capitalized software, per tahun fiskal.
+    Butuh 5 tahun fiskal BERURUTAN yang lengkap (OCF + capex + revenue).
+    Return (dict_metrik, None) atau (None, reason).
+    """
+    if not ocf_pts:
+        return None, "no_ocf"
+    if not capex_pts:
+        return None, "no_capex"
+    if not rev_pts:
+        return None, "no_revenue"
+
+    capex_map = to_end_map(capex_pts)
+    sw_map = to_end_map(sw_pts)
+    rev_map = to_end_map(rev_pts)
+
+    records = []
+    for p in sorted(ocf_pts, key=lambda x: x["end"], reverse=True):
+        capex = lookup_by_end(capex_map, p["end"])
+        rev = lookup_by_end(rev_map, p["end"])
+        if capex is None or rev is None or rev <= 0:
+            continue
+        sw = lookup_by_end(sw_map, p["end"]) or 0.0
+        capex_total = abs(capex) + abs(sw)
+        records.append({
+            "end": p["end"],
+            "rev": float(rev),
+            "capex_total": float(capex_total),
+            "fcf": float(p["val"]) - float(capex_total),
+        })
+
+    if not records:
+        return None, "no_aligned_years"
+
+    # ambil run tahun fiskal berurutan mulai dari yang terbaru
+    run = [records[0]]
+    for r in records[1:]:
+        gap = (datetime.fromisoformat(run[-1]["end"]) - datetime.fromisoformat(r["end"])).days
+        if 330 <= gap <= 400:
+            run.append(r)
+        else:
+            break
+    run = run[:LOOKBACK_YEARS]
+    if len(run) < LOOKBACK_YEARS:
+        return None, f"fcf_years_insufficient({len(run)})"
+
+    latest_end = datetime.fromisoformat(run[0]["end"])
+    if (datetime.now() - latest_end).days > STALE_DAYS:
+        return None, "stale_latest_fy"
+
+    series = list(reversed(run))  # oldest -> newest
+    fcfs = [r["fcf"] for r in series]
+    margins = [r["fcf"] / r["rev"] * 100 for r in series]
+    capex_pcts = [r["capex_total"] / r["rev"] * 100 for r in series]
+
+    yoy_count = len(fcfs) - 1
+    up_years = sum(1 for i in range(1, len(fcfs)) if fcfs[i] > fcfs[i - 1])
+
+    max_drop = 0.0
+    for i in range(1, len(fcfs)):
+        prev, cur = fcfs[i - 1], fcfs[i]
+        if cur < prev:
+            drop = 100.0 if prev <= 0 else (prev - cur) / prev * 100
+            max_drop = max(max_drop, drop)
+
+    span_years = round((datetime.fromisoformat(series[-1]["end"]) -
+                        datetime.fromisoformat(series[0]["end"])).days / 365.25)
+    cagr = None
+    if fcfs[0] > 0 and fcfs[-1] > 0 and span_years >= 1:
+        cagr = round(((fcfs[-1] / fcfs[0]) ** (1 / span_years) - 1) * 100, 2)
+
+    return {
+        "latestFY": series[-1]["end"],
+        "years": len(series),
+        "fcfLatestM": round(fcfs[-1] / 1e6, 1),
+        "fcfSeriesM": [round(v / 1e6, 1) for v in fcfs],
+        "capexPctAvg5Y": round(sum(capex_pcts) / len(capex_pcts), 2),
+        "fcfMarginLatest": round(margins[-1], 2),
+        "fcfMarginAvg5Y": round(sum(margins) / len(margins), 2),
+        "fcfCAGR5Y": cagr,
+        "fcfUpYears": up_years,
+        "fcfYoYCount": yoy_count,
+        "fcfAllPositive": all(v > 0 for v in fcfs),
+        "fcfMaxDropPct": round(max_drop, 2),
+        "fcfLatestGtOldest": fcfs[-1] > fcfs[0],
+    }, None
 
 
 def calc_revenue_cagr_5y(rev_points):
     """
-    FIX v2: years dihitung dari SELISIH fy (fiscal year) beneran antara
-    titik tertua & terbaru - bukan dari jumlah titik data (len-1). Ini
-    yang bikin CAGR immune terhadap gap data akibat tag switching SEC.
-    Return (cagr_or_None, reason_if_none).
+    years dihitung dari SELISIH fy beneran antara titik tertua & terbaru -
+    bukan dari jumlah titik data (FIX v2). Return (cagr_or_None, reason_if_none).
     """
     if not rev_points or len(rev_points) < 2:
         return None, "insufficient_revenue_points"
 
     sorted_asc = sorted(rev_points, key=lambda p: p["fy"])
     oldest, newest = sorted_asc[0], sorted_asc[-1]
-    years = newest["fy"] - oldest["fy"]  # <- FIX: fy gap, bukan len-1
+    years = newest["fy"] - oldest["fy"]
 
     if years < MIN_YEAR_SPAN:
         return None, f"year_span_too_small({years})"
@@ -279,28 +432,47 @@ def calc_revenue_cagr_5y(rev_points):
 
 
 def fetch_ticker_financials(symbol, cik):
-    eps_points, reason = fetch_concept_history(cik, "EarningsPerShareDiluted")
+    # --- EPS (logika lama, tapi gagal EPS gak otomatis bikin ticker gagal total) ---
+    eps_points, eps_reason = fetch_concept_history(cik, "EarningsPerShareDiluted")
     time.sleep(CALL_DELAY_SEC)
     if eps_points is None:
-        eps_points, reason = fetch_concept_history(cik, "EarningsPerShareBasic")
+        eps_points, eps_reason = fetch_concept_history(cik, "EarningsPerShareBasic")
         time.sleep(CALL_DELAY_SEC)
-    if eps_points is None or len(eps_points) < 2:
-        return None, reason or "insufficient_eps_data"
+    eps_ok = eps_points is not None and len(eps_points) >= 2
+    avg_eps_5y = round(sum(p["val"] for p in eps_points) / len(eps_points), 4) if eps_ok else None
 
-    eps_vals = [p["val"] for p in eps_points]
-    avg_eps_5y = sum(eps_vals) / len(eps_vals)
-
-    rev_points, _ = fetch_concept_history(cik, "Revenues")
-    time.sleep(CALL_DELAY_SEC)
-    revenue_cagr_5y, cagr_reason = calc_revenue_cagr_5y(rev_points)
+    # --- Revenue (multi-tag gabungan) ---
+    rev_points = fetch_merged_history(cik, REVENUE_TAGS)
+    revenue_cagr_5y, cagr_reason = calc_revenue_cagr_5y(rev_points[:LOOKBACK_YEARS] if rev_points else None)
     if revenue_cagr_5y is None and cagr_reason:
         print(f"  (info) revenueCAGR5Y skipped: {cagr_reason}")
 
-    return {
-        "avgEPS5Y": round(avg_eps_5y, 4),
+    # --- FCF ---
+    fcf, fcf_reason = None, None
+    ocf_pts = fetch_merged_history(cik, OCF_TAGS)
+    if not ocf_pts:
+        fcf_reason = "no_ocf"
+    else:
+        capex_pts = fetch_merged_history(cik, CAPEX_TAGS)
+        if not capex_pts:
+            fcf_reason = "no_capex"
+        else:
+            sw_pts = fetch_merged_history(cik, SOFTWARE_CAPEX_TAGS, stop_on_first=True)
+            fcf, fcf_reason = compute_fcf_metrics(ocf_pts, capex_pts, sw_pts, rev_points)
+
+    if not eps_ok and fcf is None:
+        return None, eps_reason or fcf_reason or "no_usable_data"
+
+    result = {
+        "schema": SCHEMA_VERSION,
+        "avgEPS5Y": avg_eps_5y,
         "revenueCAGR5Y": revenue_cagr_5y,
+        "fcf": fcf,
         "lastFetched": datetime.now(timezone.utc).isoformat(),
-    }, None
+    }
+    if fcf is None:
+        result["fcfReason"] = fcf_reason
+    return result, None
 
 
 def main():
@@ -311,6 +483,7 @@ def main():
     cache = load_existing_cache()
 
     fetched, skipped_fresh, failed = 0, 0, 0
+    fcf_ok, fcf_na = 0, 0
     fail_reasons = []
 
     for symbol in tickers:
@@ -336,13 +509,22 @@ def main():
 
         cache[symbol] = result
         fetched += 1
-        print(f"  OK avgEPS5Y={result['avgEPS5Y']} revCAGR5Y={result['revenueCAGR5Y']}")
+        f = result.get("fcf")
+        if f:
+            fcf_ok += 1
+            print(f"  OK avgEPS5Y={result['avgEPS5Y']} revCAGR5Y={result['revenueCAGR5Y']} "
+                  f"capex%={f['capexPctAvg5Y']} fcfMargin={f['fcfMarginLatest']}% "
+                  f"up={f['fcfUpYears']}/{f['fcfYoYCount']}")
+        else:
+            fcf_na += 1
+            print(f"  OK avgEPS5Y={result['avgEPS5Y']} revCAGR5Y={result['revenueCAGR5Y']} "
+                  f"FCF=N/A ({result.get('fcfReason')})")
 
     with open(OUTPUT_FILE, "w") as f:
         json.dump(cache, f, indent=2, sort_keys=True)
 
     print("\n=== SUMMARY ===")
-    print(f"Fetched baru : {fetched}")
+    print(f"Fetched baru : {fetched}  (FCF ok: {fcf_ok} | FCF N/A: {fcf_na})")
     print(f"Skip (fresh) : {skipped_fresh}")
     print(f"Gagal        : {failed}")
     if fail_reasons:
