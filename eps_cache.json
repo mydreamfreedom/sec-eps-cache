@@ -9,6 +9,68 @@
     "lastFetched": "2026-11-21T22:42:38.741049+00:00",
     "revenueCAGR5Y": 10.9804
   },
+  "ACMR": {
+    "avgEPS5Y": 1.046,
+    "fcf": {
+      "capexPctAvg5Y": 10.97,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -66.6,
+      "fcfMarginAvg5Y": -16.28,
+      "fcfMarginLatest": -7.39,
+      "fcfMaxDropPct": 195.17,
+      "fcfSeriesM": [
+        -49.2,
+        -153.3,
+        -137.2,
+        70.0,
+        -66.6
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:53:24.743189+00:00",
+    "revenueCAGR5Y": 36.4832,
+    "schema": 5
+  },
+  "ACT": {
+    "avgEPS5Y": 4.134,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-19T23:53:28.125775+00:00",
+    "revenueCAGR5Y": 2.5399,
+    "schema": 5
+  },
+  "ADM": {
+    "avgEPS5Y": 4.962,
+    "fcf": {
+      "capexPctAvg5Y": 1.53,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -6.18,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 4204.0,
+      "fcfMarginAvg5Y": 3.66,
+      "fcfMarginLatest": 5.24,
+      "fcfMaxDropPct": 60.21,
+      "fcfSeriesM": [
+        5426.0,
+        2159.0,
+        2966.0,
+        1227.0,
+        4204.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:53:32.005972+00:00",
+    "revenueCAGR5Y": -1.4936,
+    "schema": 5
+  },
   "AEE": {
     "avgEPS5Y": 4.426,
     "lastFetched": "2026-11-21T22:42:40.741716+00:00",
@@ -24,25 +86,188 @@
     "lastFetched": "2026-11-21T22:42:42.883193+00:00",
     "revenueCAGR5Y": 6.8357
   },
+  "AFL": {
+    "avgEPS5Y": 7.482,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-19T23:53:35.286661+00:00",
+    "revenueCAGR5Y": -5.5346,
+    "schema": 5
+  },
   "ALB": {
     "avgEPS5Y": 4.06,
-    "lastFetched": "2026-11-21T22:42:43.990265+00:00",
-    "revenueCAGR5Y": 11.4947
+    "fcf": {
+      "capexPctAvg5Y": 22.2,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 692.5,
+      "fcfMarginAvg5Y": -4.62,
+      "fcfMarginLatest": 13.46,
+      "fcfMaxDropPct": 228.13,
+      "fcfSeriesM": [
+        -609.4,
+        646.2,
+        -828.0,
+        -992.7,
+        692.5
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:53:38.940443+00:00",
+    "revenueCAGR5Y": 11.4947,
+    "schema": 5
   },
   "ALGN": {
     "avgEPS5Y": 6.276,
-    "lastFetched": "2026-11-21T22:42:45.336319+00:00",
-    "revenueCAGR5Y": 12.8513
+    "fcf": {
+      "capexPctAvg5Y": 5.6,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -10.69,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 490.8,
+      "fcfMarginAvg5Y": 14.08,
+      "fcfMarginLatest": 12.16,
+      "fcfMaxDropPct": 64.12,
+      "fcfSeriesM": [
+        771.4,
+        276.8,
+        608.1,
+        622.7,
+        490.8
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:53:42.896071+00:00",
+    "revenueCAGR5Y": 0.517,
+    "schema": 5
   },
   "ALNY": {
     "avgEPS5Y": -3.974,
     "lastFetched": "2026-11-21T22:42:46.450213+00:00",
     "revenueCAGR5Y": 67.7548
   },
+  "AMAL": {
+    "avgEPS5Y": 2.8,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:53:48.586094+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "AMAT": {
+    "avgEPS5Y": 9.088,
+    "fcf": {
+      "capexPctAvg5Y": 5.47,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 7.66,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 6196.0,
+      "fcfMarginAvg5Y": 22.43,
+      "fcfMarginLatest": 17.99,
+      "fcfMaxDropPct": 23.89,
+      "fcfSeriesM": [
+        4612.0,
+        7594.0,
+        7487.0,
+        5698.0,
+        6196.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-10-25",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:53:52.544465+00:00",
+    "revenueCAGR5Y": 7.5085,
+    "schema": 5
+  },
+  "AMCR": {
+    "avgEPS5Y": 1.5468,
+    "fcf": {
+      "capexPctAvg5Y": 3.72,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 5.32,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 1229.0,
+      "fcfMarginAvg5Y": 5.71,
+      "fcfMarginLatest": 5.23,
+      "fcfMaxDropPct": 26.43,
+      "fcfSeriesM": [
+        999.0,
+        735.0,
+        829.0,
+        810.0,
+        1229.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-06-30",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:53:57.078564+00:00",
+    "revenueCAGR5Y": 12.7519,
+    "schema": 5
+  },
+  "AMP": {
+    "avgEPS5Y": 29.844,
+    "fcf": {
+      "capexPctAvg5Y": 1.03,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 26.32,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 8161.0,
+      "fcfMarginAvg5Y": 32.07,
+      "fcfMarginLatest": 43.15,
+      "fcfMaxDropPct": 0.0,
+      "fcfSeriesM": [
+        3205.0,
+        4225.0,
+        4501.0,
+        6419.0,
+        8161.0
+      ],
+      "fcfUpYears": 4,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:01.070400+00:00",
+    "revenueCAGR5Y": 9.0163,
+    "schema": 5
+  },
   "ANDE": {
     "avgEPS5Y": 2.674,
-    "lastFetched": "2026-11-22T23:08:34.061645+00:00",
-    "revenueCAGR5Y": -3.3415
+    "fcf": {
+      "capexPctAvg5Y": 1.14,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": -56.1,
+      "fcfMarginAvg5Y": 1.31,
+      "fcfMarginLatest": -0.51,
+      "fcfMaxDropPct": 130.78,
+      "fcfSeriesM": [
+        -126.8,
+        178.8,
+        796.3,
+        182.3,
+        -56.1
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:04.907887+00:00",
+    "revenueCAGR5Y": -3.3415,
+    "schema": 5
   },
   "ANIP": {
     "avgEPS5Y": -0.664,
@@ -54,30 +279,389 @@
     "lastFetched": "2026-11-21T22:42:48.575303+00:00",
     "revenueCAGR5Y": 18.3553
   },
+  "ARCB": {
+    "avgEPS5Y": 7.504,
+    "fcf": {
+      "capexPctAvg5Y": 3.91,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -19.92,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 100.8,
+      "fcfMarginAvg5Y": 3.64,
+      "fcfMarginLatest": 2.51,
+      "fcfMaxDropPct": 70.47,
+      "fcfSeriesM": [
+        245.0,
+        305.3,
+        90.2,
+        45.8,
+        100.8
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:08.499541+00:00",
+    "revenueCAGR5Y": 1.5816,
+    "schema": 5
+  },
+  "ARWR": {
+    "avgEPS5Y": -2.742,
+    "fcf": {
+      "capexPctAvg5Y": 816.89,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -283.9,
+      "fcfMarginAvg5Y": -3455.48,
+      "fcfMarginLatest": -62.98,
+      "fcfMaxDropPct": 280.99,
+      "fcfSeriesM": [
+        -188.9,
+        -330.6,
+        -604.3,
+        156.9,
+        -283.9
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-09-30",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:12.618050+00:00",
+    "revenueCAGR5Y": 16.6797,
+    "schema": 5
+  },
+  "ATLC": {
+    "avgEPS5Y": 5.672,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(2)",
+    "lastFetched": "2026-12-19T23:54:22.094723+00:00",
+    "revenueCAGR5Y": 27.3634,
+    "schema": 5
+  },
   "ATO": {
     "avgEPS5Y": 2.0867,
     "lastFetched": "2026-11-21T22:42:50.630397+00:00",
     "revenueCAGR5Y": 4.3416
   },
+  "AVT": {
+    "avgEPS5Y": 5.478,
+    "fcf": {
+      "capexPctAvg5Y": 0.56,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -354.5,
+      "fcfMarginAvg5Y": -0.25,
+      "fcfMarginLatest": -1.28,
+      "fcfMaxDropPct": 161.43,
+      "fcfSeriesM": [
+        -268.2,
+        -908.4,
+        463.5,
+        577.0,
+        -354.5
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-06-27",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:26.204520+00:00",
+    "revenueCAGR5Y": 3.2539,
+    "schema": 5
+  },
   "AXP": {
     "avgEPS5Y": 12.094,
-    "lastFetched": "2026-11-22T23:08:36.389170+00:00",
-    "revenueCAGR5Y": -0.9671
+    "fcf": {
+      "capexPctAvg5Y": 5.2,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 5.14,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 16003.0,
+      "fcfMarginAvg5Y": 43.82,
+      "fcfMarginLatest": 38.74,
+      "fcfMaxDropPct": 28.58,
+      "fcfSeriesM": [
+        13095.0,
+        19224.0,
+        16996.0,
+        12139.0,
+        16003.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:30.147290+00:00",
+    "revenueCAGR5Y": 10.4881,
+    "schema": 5
+  },
+  "AXSM": {
+    "avgEPS5Y": -4.602,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(3)",
+    "lastFetched": "2026-12-19T23:54:35.758080+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "AXTI": {
+    "avgEPS5Y": -0.094,
+    "fcf": {
+      "capexPctAvg5Y": 13.63,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": -18.8,
+      "fcfMarginAvg5Y": -19.79,
+      "fcfMarginLatest": -21.26,
+      "fcfMaxDropPct": 100.0,
+      "fcfSeriesM": [
+        -33.0,
+        -37.2,
+        -7.1,
+        -17.9,
+        -18.8
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:39.783115+00:00",
+    "revenueCAGR5Y": -10.4571,
+    "schema": 5
   },
   "BA": {
     "avgEPS5Y": -7.0,
     "lastFetched": "2026-11-21T22:42:51.664211+00:00",
     "revenueCAGR5Y": 9.4746
   },
+  "BAC": {
+    "avgEPS5Y": 3.362,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-19T23:54:43.045300+00:00",
+    "revenueCAGR5Y": 6.1396,
+    "schema": 5
+  },
+  "BANR": {
+    "avgEPS5Y": 5.456,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:54:48.599781+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "BCPC": {
+    "avgEPS5Y": 3.644,
+    "fcf": null,
+    "fcfReason": "stale_latest_fy",
+    "lastFetched": "2026-12-19T23:54:53.776903+00:00",
+    "revenueCAGR5Y": 6.7387,
+    "schema": 5
+  },
+  "BELFB": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 1.88,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 68.6,
+      "fcfMarginAvg5Y": 8.07,
+      "fcfMarginLatest": 10.16,
+      "fcfMaxDropPct": 37.69,
+      "fcfSeriesM": [
+        -4.8,
+        31.4,
+        96.2,
+        60.0,
+        68.6
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:54:58.612023+00:00",
+    "revenueCAGR5Y": 5.5846,
+    "schema": 5
+  },
+  "BFC": {
+    "avgEPS5Y": 6.502,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:55:04.582016+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
   "BG": {
     "avgEPS5Y": 10.384,
-    "lastFetched": "2026-11-28T23:16:04.602704+00:00",
-    "revenueCAGR5Y": 4.4218
+    "fcf": {
+      "capexPctAvg5Y": 1.69,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": -879.0,
+      "fcfMarginAvg5Y": -2.25,
+      "fcfMarginLatest": -1.25,
+      "fcfMaxDropPct": 267.75,
+      "fcfSeriesM": [
+        -3293.0,
+        -6104.0,
+        2186.0,
+        524.0,
+        -879.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:55:08.199515+00:00",
+    "revenueCAGR5Y": 4.4218,
+    "schema": 5
   },
   "BHF": {
     "avgEPS5Y": 12.33,
     "lastFetched": "2026-11-21T22:42:52.914076+00:00",
     "revenueCAGR5Y": 7.9849
+  },
+  "BHRB": {
+    "avgEPS5Y": 4.864,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:55:14.333327+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "BKR": {
+    "avgEPS5Y": -2.144,
+    "fcf": {
+      "capexPctAvg5Y": 4.57,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 13.7,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 2537.0,
+      "fcfMarginAvg5Y": 7.08,
+      "fcfMarginLatest": 9.15,
+      "fcfMaxDropPct": 40.78,
+      "fcfSeriesM": [
+        1518.0,
+        899.0,
+        1838.0,
+        2054.0,
+        2537.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:55:19.225128+00:00",
+    "revenueCAGR5Y": 7.845,
+    "schema": 5
+  },
+  "BMY": {
+    "avgEPS5Y": 1.796,
+    "fcf": {
+      "capexPctAvg5Y": 2.5,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -4.17,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 12845.0,
+      "fcfMarginAvg5Y": 28.47,
+      "fcfMarginLatest": 26.65,
+      "fcfMaxDropPct": 21.57,
+      "fcfSeriesM": [
+        15234.0,
+        11948.0,
+        12651.0,
+        13942.0,
+        12845.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:55:27.899543+00:00",
+    "revenueCAGR5Y": 0.961,
+    "schema": 5
+  },
+  "BOKF": {
+    "avgEPS5Y": 8.392,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:55:39.047217+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "BPOP": {
+    "avgEPS5Y": 10.894,
+    "fcf": null,
+    "fcfReason": "no_aligned_years",
+    "lastFetched": "2026-12-19T23:55:45.140406+00:00",
+    "revenueCAGR5Y": 29.8061,
+    "schema": 5
+  },
+  "C": {
+    "avgEPS5Y": 6.822,
+    "fcf": {
+      "capexPctAvg5Y": 7.47,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -74152.0,
+      "fcfMarginAvg5Y": -27.26,
+      "fcfMarginLatest": -87.01,
+      "fcfMaxDropPct": 511.58,
+      "fcfSeriesM": [
+        42971.0,
+        19437.0,
+        -79999.0,
+        -26169.0,
+        -74152.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:55:48.613408+00:00",
+    "revenueCAGR5Y": 4.3479,
+    "schema": 5
+  },
+  "CACC": {
+    "avgEPS5Y": 35.418,
+    "fcf": {
+      "capexPctAvg5Y": 0.19,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -0.21,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1053.0,
+      "fcfMarginAvg5Y": 57.14,
+      "fcfMarginLatest": 45.44,
+      "fcfMaxDropPct": 7.31,
+      "fcfSeriesM": [
+        1061.8,
+        1235.6,
+        1199.8,
+        1136.1,
+        1053.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:55:52.315346+00:00",
+    "revenueCAGR5Y": 5.7052,
+    "schema": 5
   },
   "CALM": {
     "avgEPS5Y": 11.102,
@@ -99,6 +683,60 @@
     "lastFetched": "2026-11-21T22:42:58.136502+00:00",
     "revenueCAGR5Y": 7.9068
   },
+  "CAT": {
+    "avgEPS5Y": 17.09,
+    "fcf": {
+      "capexPctAvg5Y": 2.79,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 9.94,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 8918.0,
+      "fcfMarginAvg5Y": 13.68,
+      "fcfMarginLatest": 13.19,
+      "fcfMaxDropPct": 11.24,
+      "fcfSeriesM": [
+        6105.0,
+        6470.0,
+        11288.0,
+        10047.0,
+        8918.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:01.359490+00:00",
+    "revenueCAGR5Y": 7.3095,
+    "schema": 5
+  },
+  "CATY": {
+    "avgEPS5Y": 4.396,
+    "fcf": {
+      "capexPctAvg5Y": 8.28,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 2.41,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 363.7,
+      "fcfMarginAvg5Y": 822.67,
+      "fcfMarginLatest": 676.03,
+      "fcfMaxDropPct": 17.81,
+      "fcfSeriesM": [
+        330.6,
+        464.0,
+        381.3,
+        325.5,
+        363.7
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:06.028259+00:00",
+    "revenueCAGR5Y": 8.3202,
+    "schema": 5
+  },
   "CDNS": {
     "avgEPS5Y": 3.464,
     "lastFetched": "2026-11-28T00:59:04.819492+00:00",
@@ -106,18 +744,118 @@
   },
   "CELC": {
     "avgEPS5Y": -2.9875,
-    "lastFetched": "2026-11-21T22:42:59.110379+00:00",
-    "revenueCAGR5Y": null
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:56:11.709488+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
   },
   "CENX": {
     "avgEPS5Y": 0.244,
     "lastFetched": "2026-11-21T22:43:00.164019+00:00",
     "revenueCAGR5Y": 19.8007
   },
+  "CF": {
+    "avgEPS5Y": 8.84,
+    "fcf": {
+      "capexPctAvg5Y": 8.31,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -6.51,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1802.0,
+      "fcfMarginAvg5Y": 31.1,
+      "fcfMarginLatest": 25.44,
+      "fcfMaxDropPct": 33.63,
+      "fcfSeriesM": [
+        2359.0,
+        3402.0,
+        2258.0,
+        1753.0,
+        1802.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:15.258863+00:00",
+    "revenueCAGR5Y": 2.0254,
+    "schema": 5
+  },
+  "CFG": {
+    "avgEPS5Y": 3.856,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(2)",
+    "lastFetched": "2026-12-19T23:56:20.027238+00:00",
+    "revenueCAGR5Y": 5.5401,
+    "schema": 5
+  },
   "CG": {
     "avgEPS5Y": 2.964,
     "lastFetched": "2026-11-21T22:43:01.325281+00:00",
     "revenueCAGR5Y": -14.108
+  },
+  "CGNX": {
+    "avgEPS5Y": 0.948,
+    "fcf": {
+      "capexPctAvg5Y": 1.74,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -5.64,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 236.8,
+      "fcfMarginAvg5Y": 20.05,
+      "fcfMarginLatest": 23.81,
+      "fcfMaxDropPct": 59.85,
+      "fcfSeriesM": [
+        298.6,
+        223.7,
+        89.8,
+        134.0,
+        236.8
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:24.068173+00:00",
+    "revenueCAGR5Y": -1.0466,
+    "schema": 5
+  },
+  "CHCO": {
+    "avgEPS5Y": 7.378,
+    "fcf": {
+      "capexPctAvg5Y": 4.05,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 6.74,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 128.4,
+      "fcfMarginAvg5Y": 173.32,
+      "fcfMarginLatest": 172.91,
+      "fcfMaxDropPct": 4.03,
+      "fcfSeriesM": [
+        99.0,
+        113.7,
+        134.6,
+        129.2,
+        128.4
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:28.522074+00:00",
+    "revenueCAGR5Y": 3.4233,
+    "schema": 5
+  },
+  "CHRD": {
+    "avgEPS5Y": 22.66,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-19T23:56:32.674229+00:00",
+    "revenueCAGR5Y": 32.5506,
+    "schema": 5
   },
   "CHRW": {
     "avgEPS5Y": 5.024,
@@ -131,23 +869,153 @@
   },
   "CMI": {
     "avgEPS5Y": 16.75,
-    "lastFetched": "2026-11-21T22:43:04.542498+00:00",
-    "revenueCAGR5Y": 8.8085
+    "fcf": {
+      "capexPctAvg5Y": 3.46,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 12.87,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 2386.0,
+      "fcfMarginAvg5Y": 5.17,
+      "fcfMarginLatest": 7.09,
+      "fcfMaxDropPct": 89.87,
+      "fcfSeriesM": [
+        1470.0,
+        1046.0,
+        2753.0,
+        279.0,
+        2386.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:35.439206+00:00",
+    "revenueCAGR5Y": 8.8085,
+    "schema": 5
   },
   "CMS": {
     "avgEPS5Y": 3.476,
     "lastFetched": "2026-11-21T22:43:05.788073+00:00",
     "revenueCAGR5Y": 3.894
   },
+  "CNC": {
+    "avgEPS5Y": 0.416,
+    "fcf": {
+      "capexPctAvg5Y": 0.54,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 7.01,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 4321.0,
+      "fcfMarginAvg5Y": 2.58,
+      "fcfMarginLatest": 2.22,
+      "fcfMaxDropPct": 106.75,
+      "fcfSeriesM": [
+        3295.0,
+        5257.0,
+        7254.0,
+        -490.0,
+        4321.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:38.786443+00:00",
+    "revenueCAGR5Y": 11.5083,
+    "schema": 5
+  },
   "COCO": {
     "avgEPS5Y": 0.682,
     "lastFetched": "2026-11-21T22:43:06.922767+00:00",
     "revenueCAGR5Y": null
   },
+  "COF": {
+    "avgEPS5Y": 14.484,
+    "fcf": {
+      "capexPctAvg5Y": 2.73,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 22.49,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 26140.0,
+      "fcfMarginAvg5Y": 44.27,
+      "fcfMarginLatest": 48.92,
+      "fcfMaxDropPct": 13.56,
+      "fcfSeriesM": [
+        11612.0,
+        12875.0,
+        19614.0,
+        16955.0,
+        26140.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:42.400379+00:00",
+    "revenueCAGR5Y": 15.1095,
+    "schema": 5
+  },
+  "COHU": {
+    "avgEPS5Y": 0.588,
+    "fcf": {
+      "capexPctAvg5Y": 2.59,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": -40.55,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 10.7,
+      "fcfMarginAvg5Y": 7.12,
+      "fcfMarginLatest": 2.37,
+      "fcfMaxDropPct": 109.2,
+      "fcfSeriesM": [
+        85.9,
+        98.1,
+        85.4,
+        -7.9,
+        10.7
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-27",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:46.726735+00:00",
+    "revenueCAGR5Y": -15.4708,
+    "schema": 5
+  },
   "COST": {
     "avgEPS5Y": 2.76,
     "lastFetched": "2026-11-21T22:43:08.024738+00:00",
     "revenueCAGR5Y": 8.8682
+  },
+  "CRDO": {
+    "avgEPS5Y": 0.452,
+    "fcf": {
+      "capexPctAvg5Y": 9.79,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 407.0,
+      "fcfMarginAvg5Y": -4.93,
+      "fcfMarginLatest": 30.48,
+      "fcfMaxDropPct": 0.0,
+      "fcfSeriesM": [
+        -48.4,
+        -46.3,
+        17.1,
+        29.0,
+        407.0
+      ],
+      "fcfUpYears": 4,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-05-02",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:50.579404+00:00",
+    "revenueCAGR5Y": 88.1767,
+    "schema": 5
   },
   "CRH": {
     "avgEPS5Y": 4.658,
@@ -159,6 +1027,95 @@
     "lastFetched": "2026-11-21T22:43:10.037306+00:00",
     "revenueCAGR5Y": null
   },
+  "CTBI": {
+    "avgEPS5Y": 4.784,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:56:56.124691+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "CVS": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 0.8,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -16.09,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 7807.0,
+      "fcfMarginAvg5Y": 3.22,
+      "fcfMarginLatest": 1.94,
+      "fcfMaxDropPct": 39.14,
+      "fcfSeriesM": [
+        15745.0,
+        13450.0,
+        10395.0,
+        6326.0,
+        7807.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:56:59.621306+00:00",
+    "revenueCAGR5Y": 8.3148,
+    "schema": 5
+  },
+  "CYTK": {
+    "avgEPS5Y": -4.876,
+    "fcf": {
+      "capexPctAvg5Y": 29.9,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -534.8,
+      "fcfMarginAvg5Y": -1778.64,
+      "fcfMarginLatest": -607.48,
+      "fcfMaxDropPct": 100.0,
+      "fcfSeriesM": [
+        -191.4,
+        -310.9,
+        -415.7,
+        -399.8,
+        -534.8
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:03.605297+00:00",
+    "revenueCAGR5Y": 5.7383,
+    "schema": 5
+  },
+  "DAVE": {
+    "avgEPS5Y": -0.432,
+    "fcf": {
+      "capexPctAvg5Y": 3.1,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 283.2,
+      "fcfMarginAvg5Y": 12.73,
+      "fcfMarginLatest": 51.11,
+      "fcfMaxDropPct": 100.0,
+      "fcfSeriesM": [
+        -7.0,
+        -54.2,
+        25.2,
+        117.6,
+        283.2
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:06.435891+00:00",
+    "revenueCAGR5Y": 37.953,
+    "schema": 5
+  },
   "DD": {
     "avgEPS5Y": 4.88,
     "lastFetched": "2026-11-21T22:43:11.052282+00:00",
@@ -166,8 +1123,30 @@
   },
   "DHI": {
     "avgEPS5Y": 13.27,
-    "lastFetched": "2026-11-21T22:43:12.291423+00:00",
-    "revenueCAGR5Y": -0.3276
+    "fcf": {
+      "capexPctAvg5Y": 0.44,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 68.66,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 3346.8,
+      "fcfMarginAvg5Y": 7.63,
+      "fcfMarginLatest": 10.13,
+      "fcfMaxDropPct": 51.28,
+      "fcfSeriesM": [
+        413.6,
+        4155.5,
+        2024.5,
+        3283.5,
+        3346.8
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-09-30",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:09.791649+00:00",
+    "revenueCAGR5Y": -0.3276,
+    "schema": 5
   },
   "DOV": {
     "avgEPS5Y": 10.014,
@@ -184,25 +1163,198 @@
     "lastFetched": "2026-11-21T22:43:15.544240+00:00",
     "revenueCAGR5Y": 10.4068
   },
+  "DVA": {
+    "avgEPS5Y": 8.548,
+    "fcf": {
+      "capexPctAvg5Y": 4.79,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 0.41,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 1310.6,
+      "fcfMarginAvg5Y": 10.54,
+      "fcfMarginLatest": 9.61,
+      "fcfMaxDropPct": 25.46,
+      "fcfSeriesM": [
+        1289.4,
+        961.1,
+        1491.0,
+        1466.6,
+        1310.6
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:13.214646+00:00",
+    "revenueCAGR5Y": 4.0969,
+    "schema": 5
+  },
+  "DVN": {
+    "avgEPS5Y": 5.576,
+    "fcf": {
+      "capexPctAvg5Y": 19.75,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 1.75,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 3119.0,
+      "fcfMarginAvg5Y": 21.84,
+      "fcfMarginLatest": 18.15,
+      "fcfMaxDropPct": 55.56,
+      "fcfSeriesM": [
+        2910.0,
+        5988.0,
+        2661.0,
+        2955.0,
+        3119.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:17.296742+00:00",
+    "revenueCAGR5Y": 8.9339,
+    "schema": 5
+  },
+  "EBAY": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 4.51,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -10.28,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1434.0,
+      "fcfMarginAvg5Y": 18.22,
+      "fcfMarginLatest": 12.92,
+      "fcfMaxDropPct": 26.69,
+      "fcfSeriesM": [
+        2213.0,
+        1805.0,
+        1970.0,
+        1956.0,
+        1434.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:22.102494+00:00",
+    "revenueCAGR5Y": 1.593,
+    "schema": 5
+  },
   "ED": {
     "avgEPS5Y": 5.32,
     "lastFetched": "2026-11-22T23:08:38.838898+00:00",
     "revenueCAGR5Y": 5.4624
+  },
+  "EFSC": {
+    "avgEPS5Y": 4.876,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:57:27.637896+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
   },
   "EIX": {
     "avgEPS5Y": 4.314,
     "lastFetched": "2026-11-21T22:43:16.567130+00:00",
     "revenueCAGR5Y": 6.6969
   },
+  "ELV": {
+    "avgEPS5Y": 25.068,
+    "fcf": {
+      "capexPctAvg5Y": 0.71,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -18.73,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 3174.0,
+      "fcfMarginAvg5Y": 3.6,
+      "fcfMarginLatest": 1.59,
+      "fcfMaxDropPct": 32.71,
+      "fcfSeriesM": [
+        7277.0,
+        7247.0,
+        6765.0,
+        4552.0,
+        3174.0
+      ],
+      "fcfUpYears": 0,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:30.915732+00:00",
+    "revenueCAGR5Y": 9.4738,
+    "schema": 5
+  },
   "EQT": {
     "avgEPS5Y": 1.918,
-    "lastFetched": "2026-11-22T23:08:41.708851+00:00",
-    "revenueCAGR5Y": 29.5942
+    "fcf": {
+      "capexPctAvg5Y": 30.31,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 47.02,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 2837.5,
+      "fcfMarginAvg5Y": 21.57,
+      "fcfMarginLatest": 32.83,
+      "fcfMaxDropPct": 50.57,
+      "fcfSeriesM": [
+        607.3,
+        2065.1,
+        1159.8,
+        573.3,
+        2837.5
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:34.999007+00:00",
+    "revenueCAGR5Y": 29.5942,
+    "schema": 5
   },
   "ES": {
     "avgEPS5Y": 2.632,
     "lastFetched": "2026-11-22T23:08:43.006872+00:00",
     "revenueCAGR5Y": 8.2579
+  },
+  "ESQ": {
+    "avgEPS5Y": 4.33,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:57:39.998562+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "ETN": {
+    "avgEPS5Y": 7.89,
+    "fcf": {
+      "capexPctAvg5Y": 3.13,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 22.3,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 3553.0,
+      "fcfMarginAvg5Y": 11.37,
+      "fcfMarginLatest": 12.94,
+      "fcfMaxDropPct": 0.0,
+      "fcfSeriesM": [
+        1588.0,
+        1935.0,
+        2867.0,
+        3519.0,
+        3553.0
+      ],
+      "fcfUpYears": 4,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:43.863604+00:00",
+    "revenueCAGR5Y": 8.7448,
+    "schema": 5
   },
   "ETR": {
     "avgEPS5Y": 4.026,
@@ -214,6 +1366,14 @@
     "lastFetched": "2026-11-22T23:08:45.652084+00:00",
     "revenueCAGR5Y": 1.637
   },
+  "EWBC": {
+    "avgEPS5Y": 8.01,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(2)",
+    "lastFetched": "2026-12-19T23:57:50.381035+00:00",
+    "revenueCAGR5Y": 1.9163,
+    "schema": 5
+  },
   "EXC": {
     "avgEPS5Y": 2.562,
     "lastFetched": "2026-11-21T22:43:20.905450+00:00",
@@ -224,10 +1384,266 @@
     "lastFetched": "2026-11-22T23:08:47.065859+00:00",
     "revenueCAGR5Y": 18.2668
   },
+  "EXPE": {
+    "avgEPS5Y": 4.888,
+    "fcf": {
+      "capexPctAvg5Y": 6.17,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 0.28,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 3110.0,
+      "fcfMarginAvg5Y": 22.41,
+      "fcfMarginLatest": 21.11,
+      "fcfMaxDropPct": 33.62,
+      "fcfSeriesM": [
+        3075.0,
+        2778.0,
+        1844.0,
+        2329.0,
+        3110.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:57:54.170007+00:00",
+    "revenueCAGR5Y": 14.4125,
+    "schema": 5
+  },
+  "FANG": {
+    "avgEPS5Y": 15.09,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-19T23:57:57.722174+00:00",
+    "revenueCAGR5Y": 21.9359,
+    "schema": 5
+  },
+  "FBNC": {
+    "avgEPS5Y": 2.872,
+    "fcf": {
+      "capexPctAvg5Y": 18.19,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 10.6,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 198.9,
+      "fcfMarginAvg5Y": 548.62,
+      "fcfMarginLatest": 294.11,
+      "fcfMaxDropPct": 43.66,
+      "fcfSeriesM": [
+        132.9,
+        225.4,
+        127.0,
+        172.1,
+        198.9
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:58:01.324991+00:00",
+    "revenueCAGR5Y": 27.8323,
+    "schema": 5
+  },
+  "FCFS": {
+    "avgEPS5Y": 5.27,
+    "fcf": {
+      "capexPctAvg5Y": 1.84,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 30.83,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 531.0,
+      "fcfMarginAvg5Y": 13.26,
+      "fcfMarginLatest": 14.51,
+      "fcfMaxDropPct": 17.92,
+      "fcfSeriesM": [
+        181.3,
+        433.7,
+        356.0,
+        471.7,
+        531.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:58:05.920925+00:00",
+    "revenueCAGR5Y": 21.1588,
+    "schema": 5
+  },
+  "FCNCA": {
+    "avgEPS5Y": 252.088,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(4)",
+    "lastFetched": "2026-12-19T23:58:11.726331+00:00",
+    "revenueCAGR5Y": 23.3634,
+    "schema": 5
+  },
+  "FCX": {
+    "avgEPS5Y": 1.234,
+    "fcf": {
+      "capexPctAvg5Y": 16.36,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -33.19,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1116.0,
+      "fcfMarginAvg5Y": 9.48,
+      "fcfMarginLatest": 4.31,
+      "fcfMaxDropPct": 72.75,
+      "fcfSeriesM": [
+        5600.0,
+        1670.0,
+        455.0,
+        2352.0,
+        1116.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:58:15.804092+00:00",
+    "revenueCAGR5Y": 3.2025,
+    "schema": 5
+  },
   "FDX": {
     "avgEPS5Y": 1.955,
     "lastFetched": "2026-11-28T23:16:09.080427+00:00",
     "revenueCAGR5Y": 9.475
+  },
+  "FE": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 26.47,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -1005.0,
+      "fcfMarginAvg5Y": -5.77,
+      "fcfMarginLatest": -6.66,
+      "fcfMaxDropPct": 150.93,
+      "fcfSeriesM": [
+        324.0,
+        -165.0,
+        -1969.0,
+        -1139.0,
+        -1005.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:58:20.636233+00:00",
+    "revenueCAGR5Y": 7.9019,
+    "schema": 5
+  },
+  "FITB": {
+    "avgEPS5Y": 3.422,
+    "fcf": null,
+    "fcfReason": "stale_latest_fy",
+    "lastFetched": "2026-12-19T23:58:26.933996+00:00",
+    "revenueCAGR5Y": 0.5268,
+    "schema": 5
+  },
+  "FIVE": {
+    "avgEPS5Y": 5.224,
+    "fcf": {
+      "capexPctAvg5Y": 7.95,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 79.4,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 411.7,
+      "fcfMarginAvg5Y": 3.89,
+      "fcfMarginLatest": 8.64,
+      "fcfMaxDropPct": 35.19,
+      "fcfSeriesM": [
+        39.7,
+        63.0,
+        164.6,
+        106.7,
+        411.7
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-01-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:58:32.421274+00:00",
+    "revenueCAGR5Y": 13.7229,
+    "schema": 5
+  },
+  "FIX": {
+    "avgEPS5Y": 12.648,
+    "fcf": {
+      "capexPctAvg5Y": 1.4,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 59.89,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 1031.5,
+      "fcfMarginAvg5Y": 8.71,
+      "fcfMarginLatest": 11.33,
+      "fcfMaxDropPct": 0.0,
+      "fcfSeriesM": [
+        157.8,
+        253.2,
+        544.7,
+        738.0,
+        1031.5
+      ],
+      "fcfUpYears": 4,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:58:35.977442+00:00",
+    "revenueCAGR5Y": 31.1798,
+    "schema": 5
+  },
+  "FMBH": {
+    "avgEPS5Y": 3.35,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:58:41.283108+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "FORM": {
+    "avgEPS5Y": 0.868,
+    "fcf": {
+      "capexPctAvg5Y": 8.81,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -36.64,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 11.7,
+      "fcfMarginAvg5Y": 6.3,
+      "fcfMarginLatest": 1.5,
+      "fcfMaxDropPct": 87.11,
+      "fcfSeriesM": [
+        72.9,
+        66.5,
+        8.6,
+        79.1,
+        11.7
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-27",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:58:45.941282+00:00",
+    "revenueCAGR5Y": 0.4939,
+    "schema": 5
+  },
+  "FRT": {
+    "avgEPS5Y": 3.774,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(2)",
+    "lastFetched": "2026-12-19T23:58:50.650338+00:00",
+    "revenueCAGR5Y": 7.6824,
+    "schema": 5
   },
   "FTAI": {
     "avgEPS5Y": 1.292,
@@ -239,20 +1655,128 @@
     "lastFetched": "2026-11-28T00:59:09.696068+00:00",
     "revenueCAGR5Y": 9.5348
   },
+  "GABC": {
+    "avgEPS5Y": 2.95,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(4)",
+    "lastFetched": "2026-12-19T23:59:01.584912+00:00",
+    "revenueCAGR5Y": 20.5729,
+    "schema": 5
+  },
   "GD": {
     "avgEPS5Y": 12.968,
     "lastFetched": "2026-11-28T23:16:12.197937+00:00",
     "revenueCAGR5Y": 8.1099
+  },
+  "GL": {
+    "avgEPS5Y": 11.022,
+    "fcf": {
+      "capexPctAvg5Y": 1.16,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -2.71,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1253.9,
+      "fcfMarginAvg5Y": 24.86,
+      "fcfMarginLatest": 20.92,
+      "fcfMaxDropPct": 7.08,
+      "fcfSeriesM": [
+        1399.4,
+        1394.3,
+        1432.9,
+        1331.4,
+        1253.9
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:59:04.899969+00:00",
+    "revenueCAGR5Y": 4.0606,
+    "schema": 5
+  },
+  "GLW": {
+    "avgEPS5Y": 1.182,
+    "fcf": {
+      "capexPctAvg5Y": 9.91,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -5.54,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1413.0,
+      "fcfMarginAvg5Y": 8.22,
+      "fcfMarginLatest": 9.04,
+      "fcfMaxDropPct": 43.04,
+      "fcfSeriesM": [
+        1775.0,
+        1011.0,
+        615.0,
+        974.0,
+        1413.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:59:09.557820+00:00",
+    "revenueCAGR5Y": 2.64,
+    "schema": 5
   },
   "GNRC": {
     "avgEPS5Y": 5.014,
     "lastFetched": "2026-11-21T22:43:25.203978+00:00",
     "revenueCAGR5Y": null
   },
+  "GOOG": {
+    "avgEPS5Y": 6.964,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(3)",
+    "lastFetched": "2026-12-19T23:59:12.875439+00:00",
+    "revenueCAGR5Y": 17.1548,
+    "schema": 5
+  },
+  "GOOGL": {
+    "avgEPS5Y": 6.964,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(3)",
+    "lastFetched": "2026-12-19T23:59:15.315305+00:00",
+    "revenueCAGR5Y": 17.1548,
+    "schema": 5
+  },
+  "GS": {
+    "avgEPS5Y": 40.848,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:59:20.812067+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
   "HIG": {
     "avgEPS5Y": 8.748,
-    "lastFetched": "2026-11-22T23:08:55.310101+00:00",
-    "revenueCAGR5Y": 6.0947
+    "fcf": {
+      "capexPctAvg5Y": 0.68,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 9.79,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 5753.0,
+      "fcfMarginAvg5Y": 18.63,
+      "fcfMarginLatest": 20.28,
+      "fcfMaxDropPct": 3.21,
+      "fcfSeriesM": [
+        3960.0,
+        3833.0,
+        4005.0,
+        5764.0,
+        5753.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:59:24.443345+00:00",
+    "revenueCAGR5Y": 6.0947,
+    "schema": 5
   },
   "HII": {
     "avgEPS5Y": 14.872,
@@ -263,6 +1787,14 @@
     "avgEPS5Y": 7.944,
     "lastFetched": "2026-11-21T22:43:27.438327+00:00",
     "revenueCAGR5Y": 1.3736
+  },
+  "HOOD": {
+    "avgEPS5Y": -1.132,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(4)",
+    "lastFetched": "2026-12-19T23:59:28.514662+00:00",
+    "revenueCAGR5Y": 25.2941,
+    "schema": 5
   },
   "HUBB": {
     "avgEPS5Y": 12.434,
@@ -279,10 +1811,134 @@
     "lastFetched": "2026-11-21T22:43:30.871715+00:00",
     "revenueCAGR5Y": null
   },
+  "IESC": {
+    "avgEPS5Y": 6.336,
+    "fcf": {
+      "capexPctAvg5Y": 1.86,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 201.4,
+      "fcfMarginAvg5Y": 4.54,
+      "fcfMarginLatest": 4.5,
+      "fcfMaxDropPct": 7.95,
+      "fcfSeriesM": [
+        -13.0,
+        136.2,
+        189.2,
+        218.8,
+        201.4
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-09-30",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:59:32.483818+00:00",
+    "revenueCAGR5Y": 19.8985,
+    "schema": 5
+  },
+  "IMKTA": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 2.56,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -13.46,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 123.3,
+      "fcfMarginAvg5Y": 1.88,
+      "fcfMarginLatest": 2.27,
+      "fcfMaxDropPct": 57.79,
+      "fcfSeriesM": [
+        219.9,
+        92.8,
+        51.7,
+        39.6,
+        123.3
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-09-26",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:59:36.400049+00:00",
+    "revenueCAGR5Y": -1.1436,
+    "schema": 5
+  },
+  "INBX": {
+    "avgEPS5Y": 27.7,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(3)",
+    "lastFetched": "2026-12-19T23:59:48.610026+00:00",
+    "revenueCAGR5Y": -15.0163,
+    "schema": 5
+  },
+  "INDB": {
+    "avgEPS5Y": 4.708,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-19T23:59:54.356697+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "INTC": {
+    "avgEPS5Y": 0.552,
+    "fcf": {
+      "capexPctAvg5Y": 36.68,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -4949.0,
+      "fcfMarginAvg5Y": -13.31,
+      "fcfMarginLatest": -9.36,
+      "fcfMaxDropPct": 187.76,
+      "fcfSeriesM": [
+        10723.0,
+        -9411.0,
+        -14279.0,
+        -15656.0,
+        -4949.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-27",
+      "years": 5
+    },
+    "lastFetched": "2026-12-19T23:59:58.127165+00:00",
+    "revenueCAGR5Y": -9.5668,
+    "schema": 5
+  },
   "IONS": {
     "avgEPS5Y": -2.016,
     "lastFetched": "2026-11-21T22:43:34.189366+00:00",
     "revenueCAGR5Y": 36.2558
+  },
+  "IOSP": {
+    "avgEPS5Y": 4.144,
+    "fcf": {
+      "capexPctAvg5Y": 3.27,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 3.8,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 62.8,
+      "fcfMarginAvg5Y": 4.5,
+      "fcfMarginLatest": 3.53,
+      "fcfMaxDropPct": 48.61,
+      "fcfSeriesM": [
+        54.1,
+        39.4,
+        130.1,
+        122.2,
+        62.8
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:03.012889+00:00",
+    "revenueCAGR5Y": 4.6329,
+    "schema": 5
   },
   "IPGP": {
     "avgEPS5Y": 1.718,
@@ -299,6 +1955,95 @@
     "lastFetched": "2026-11-21T22:43:37.641004+00:00",
     "revenueCAGR5Y": null
   },
+  "JBHT": {
+    "avgEPS5Y": 7.0,
+    "fcf": {
+      "capexPctAvg5Y": 9.19,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 36.08,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 947.6,
+      "fcfMarginAvg5Y": 3.19,
+      "fcfMarginLatest": 7.9,
+      "fcfMaxDropPct": 149.9,
+      "fcfSeriesM": [
+        276.3,
+        236.1,
+        -117.8,
+        617.8,
+        947.6
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:08.168463+00:00",
+    "revenueCAGR5Y": -0.3495,
+    "schema": 5
+  },
+  "JPM": {
+    "avgEPS5Y": 16.69,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:00:11.985561+00:00",
+    "revenueCAGR5Y": 10.6642,
+    "schema": 5
+  },
+  "KALU": {
+    "avgEPS5Y": 2.394,
+    "fcf": {
+      "capexPctAvg5Y": 4.21,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -25.5,
+      "fcfMarginAvg5Y": -0.83,
+      "fcfMarginLatest": -0.76,
+      "fcfMaxDropPct": 1060.75,
+      "fcfSeriesM": [
+        21.4,
+        -205.6,
+        68.7,
+        -13.7,
+        -25.5
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:17.003663+00:00",
+    "revenueCAGR5Y": 6.4991,
+    "schema": 5
+  },
+  "KLIC": {
+    "avgEPS5Y": 2.0528,
+    "fcf": {
+      "capexPctAvg5Y": 2.85,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -39.23,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 50.1,
+      "fcfMarginAvg5Y": 12.54,
+      "fcfMarginLatest": 4.23,
+      "fcfMaxDropPct": 88.46,
+      "fcfSeriesM": [
+        367.2,
+        129.0,
+        14.9,
+        95.2,
+        50.1
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-10-03",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:20.950987+00:00",
+    "revenueCAGR5Y": -5.8206,
+    "schema": 5
+  },
   "KTOS": {
     "avgEPS5Y": -0.028,
     "lastFetched": "2026-11-21T22:43:38.756338+00:00",
@@ -306,8 +2051,30 @@
   },
   "L": {
     "avgEPS5Y": 6.01,
-    "lastFetched": "2026-11-22T23:09:05.165987+00:00",
-    "revenueCAGR5Y": 5.9281
+    "fcf": {
+      "capexPctAvg5Y": 3.81,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 5.97,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 2700.0,
+      "fcfMarginAvg5Y": 16.41,
+      "fcfMarginLatest": 14.63,
+      "fcfMaxDropPct": 25.71,
+      "fcfSeriesM": [
+        2141.0,
+        2654.0,
+        3221.0,
+        2393.0,
+        2700.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:24.743125+00:00",
+    "revenueCAGR5Y": 5.9281,
+    "schema": 5
   },
   "LASR": {
     "avgEPS5Y": -0.914,
@@ -334,6 +2101,60 @@
     "lastFetched": "2026-11-21T22:43:45.545273+00:00",
     "revenueCAGR5Y": 4.4202
   },
+  "LRCX": {
+    "avgEPS5Y": 9.776,
+    "fcf": {
+      "capexPctAvg5Y": 3.4,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 17.64,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 4891.3,
+      "fcfMarginAvg5Y": 24.13,
+      "fcfMarginLatest": 21.05,
+      "fcfMaxDropPct": 9.66,
+      "fcfSeriesM": [
+        2553.6,
+        4677.4,
+        4255.6,
+        5414.1,
+        4891.3
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-06-28",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:29.959013+00:00",
+    "revenueCAGR5Y": 7.7636,
+    "schema": 5
+  },
+  "LSTR": {
+    "avgEPS5Y": 7.584,
+    "fcf": {
+      "capexPctAvg5Y": 0.41,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -4.03,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 215.0,
+      "fcfMarginAvg5Y": 5.73,
+      "fcfMarginLatest": 4.53,
+      "fcfMaxDropPct": 38.33,
+      "fcfSeriesM": [
+        253.5,
+        596.7,
+        368.0,
+        255.6,
+        215.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-27",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:34.119122+00:00",
+    "revenueCAGR5Y": -7.7053,
+    "schema": 5
+  },
   "LVS": {
     "avgEPS5Y": 1.41,
     "lastFetched": "2026-11-21T22:43:46.661228+00:00",
@@ -344,20 +2165,160 @@
     "lastFetched": "2026-11-21T22:43:47.858950+00:00",
     "revenueCAGR5Y": 17.2465
   },
+  "MBIN": {
+    "avgEPS5Y": 4.99,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-20T00:00:40.488564+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "MCRI": {
+    "avgEPS5Y": 4.294,
+    "fcf": {
+      "capexPctAvg5Y": 9.13,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 12.15,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 128.4,
+      "fcfMarginAvg5Y": 21.54,
+      "fcfMarginLatest": 23.56,
+      "fcfMaxDropPct": 24.8,
+      "fcfSeriesM": [
+        81.2,
+        100.3,
+        124.0,
+        93.3,
+        128.4
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:45.079079+00:00",
+    "revenueCAGR5Y": 8.3605,
+    "schema": 5
+  },
+  "MDB": {
+    "avgEPS5Y": -2.974,
+    "fcf": {
+      "capexPctAvg5Y": 0.7,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 500.2,
+      "fcfMarginAvg5Y": 6.29,
+      "fcfMarginLatest": 20.3,
+      "fcfMaxDropPct": 100.0,
+      "fcfSeriesM": [
+        -1.1,
+        -20.2,
+        115.4,
+        120.6,
+        500.2
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-01-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:00:49.490107+00:00",
+    "revenueCAGR5Y": 29.5837,
+    "schema": 5
+  },
+  "MET": {
+    "avgEPS5Y": 5.282,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:00:53.334451+00:00",
+    "revenueCAGR5Y": 2.922,
+    "schema": 5
+  },
   "MIDD": {
     "avgEPS5Y": 5.312,
     "lastFetched": "2026-11-21T22:43:49.178972+00:00",
     "revenueCAGR5Y": null
+  },
+  "MS": {
+    "avgEPS5Y": 7.504,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:00:59.513292+00:00",
+    "revenueCAGR5Y": 2.3532,
+    "schema": 5
   },
   "MSFT": {
     "avgEPS5Y": 12.544,
     "lastFetched": "2026-11-21T22:43:50.387598+00:00",
     "revenueCAGR5Y": 1.6937
   },
+  "MTB": {
+    "avgEPS5Y": 14.552,
+    "fcf": null,
+    "fcfReason": "stale_latest_fy",
+    "lastFetched": "2026-12-20T00:01:05.480294+00:00",
+    "revenueCAGR5Y": -27.4834,
+    "schema": 5
+  },
+  "MXL": {
+    "avgEPS5Y": -0.668,
+    "fcf": {
+      "capexPctAvg5Y": 3.52,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": -51.7,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 7.0,
+      "fcfMarginAvg5Y": 6.77,
+      "fcfMarginLatest": 1.5,
+      "fcfMaxDropPct": 310.49,
+      "fcfSeriesM": [
+        129.1,
+        347.5,
+        29.9,
+        -63.0,
+        7.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:09.991720+00:00",
+    "revenueCAGR5Y": -14.9178,
+    "schema": 5
+  },
   "MYRG": {
     "avgEPS5Y": 4.924,
     "lastFetched": "2026-11-22T23:09:06.424057+00:00",
     "revenueCAGR5Y": null
+  },
+  "NBTB": {
+    "avgEPS5Y": 3.202,
+    "fcf": {
+      "capexPctAvg5Y": 6.43,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 9.65,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 218.9,
+      "fcfMarginAvg5Y": 109.2,
+      "fcfMarginLatest": 119.66,
+      "fcfMaxDropPct": 15.9,
+      "fcfSeriesM": [
+        151.4,
+        176.2,
+        148.2,
+        176.8,
+        218.9
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:20.842378+00:00",
+    "revenueCAGR5Y": 4.9137,
+    "schema": 5
   },
   "NEE": {
     "avgEPS5Y": 2.836,
@@ -384,6 +2345,87 @@
     "lastFetched": "2026-11-21T22:43:53.694893+00:00",
     "revenueCAGR5Y": 3.2842
   },
+  "NTNX": {
+    "avgEPS5Y": 0.12,
+    "fcf": {
+      "capexPctAvg5Y": 3.12,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 159.69,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 840.7,
+      "fcfMarginAvg5Y": 19.82,
+      "fcfMarginLatest": 29.46,
+      "fcfMaxDropPct": 0.0,
+      "fcfSeriesM": [
+        18.5,
+        207.0,
+        597.7,
+        750.2,
+        840.7
+      ],
+      "fcfUpYears": 4,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-07-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:30.774727+00:00",
+    "revenueCAGR5Y": 15.9117,
+    "schema": 5
+  },
+  "NTRS": {
+    "avgEPS5Y": 7.374,
+    "fcf": {
+      "capexPctAvg5Y": 9.44,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 54.24,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 4759.3,
+      "fcfMarginAvg5Y": 22.1,
+      "fcfMarginLatest": 58.86,
+      "fcfMaxDropPct": 163.16,
+      "fcfSeriesM": [
+        840.9,
+        1668.9,
+        1949.8,
+        -1231.5,
+        4759.3
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:34.693479+00:00",
+    "revenueCAGR5Y": 5.756,
+    "schema": 5
+  },
+  "NVDA": {
+    "avgEPS5Y": 2.61,
+    "fcf": {
+      "capexPctAvg5Y": 3.49,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 85.69,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 96676.0,
+      "fcfMarginAvg5Y": 36.02,
+      "fcfMarginLatest": 44.77,
+      "fcfMaxDropPct": 53.17,
+      "fcfSeriesM": [
+        8132.0,
+        3808.0,
+        27021.0,
+        60853.0,
+        96676.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-01-25",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:38.862461+00:00",
+    "revenueCAGR5Y": 68.3014,
+    "schema": 5
+  },
   "NXST": {
     "avgEPS5Y": 15.438,
     "lastFetched": "2026-11-21T22:43:55.975349+00:00",
@@ -401,23 +2443,302 @@
   },
   "ODFL": {
     "avgEPS5Y": 6.186,
-    "lastFetched": "2026-11-21T22:43:59.844298+00:00",
-    "revenueCAGR5Y": null
+    "fcf": {
+      "capexPctAvg5Y": 11.31,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 9.57,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 955.1,
+      "fcfMarginAvg5Y": 14.75,
+      "fcfMarginLatest": 17.38,
+      "fcfMaxDropPct": 11.41,
+      "fcfSeriesM": [
+        662.5,
+        916.4,
+        811.8,
+        888.0,
+        955.1
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:44.515238+00:00",
+    "revenueCAGR5Y": 1.1227,
+    "schema": 5
   },
   "ORLY": {
     "avgEPS5Y": 14.688,
-    "lastFetched": "2026-11-21T22:44:02.632599+00:00",
-    "revenueCAGR5Y": null
+    "fcf": {
+      "capexPctAvg5Y": 5.26,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -12.87,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1593.2,
+      "fcfMarginAvg5Y": 14.52,
+      "fcfMarginLatest": 8.96,
+      "fcfMaxDropPct": 21.55,
+      "fcfSeriesM": [
+        2764.5,
+        2584.9,
+        2027.8,
+        2026.2,
+        1593.2
+      ],
+      "fcfUpYears": 0,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:50.107918+00:00",
+    "revenueCAGR5Y": 7.475,
+    "schema": 5
   },
   "OSIS": {
     "avgEPS5Y": 7.366,
-    "lastFetched": "2026-11-21T22:44:03.764252+00:00",
-    "revenueCAGR5Y": 4.6923
+    "fcf": {
+      "capexPctAvg5Y": 1.41,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 49.67,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 245.3,
+      "fcfMarginAvg5Y": 4.25,
+      "fcfMarginLatest": 13.74,
+      "fcfMaxDropPct": 238.74,
+      "fcfSeriesM": [
+        48.9,
+        79.0,
+        -109.6,
+        73.8,
+        245.3
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-06-30",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:55.410918+00:00",
+    "revenueCAGR5Y": 10.8413,
+    "schema": 5
+  },
+  "OXY": {
+    "avgEPS5Y": 4.386,
+    "fcf": {
+      "capexPctAvg5Y": 21.23,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -14.17,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 4105.0,
+      "fcfMarginAvg5Y": 26.76,
+      "fcfMarginLatest": 19.01,
+      "fcfMaxDropPct": 46.3,
+      "fcfSeriesM": [
+        7564.0,
+        12313.0,
+        6612.0,
+        5176.0,
+        4105.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:01:59.304447+00:00",
+    "revenueCAGR5Y": -4.4966,
+    "schema": 5
+  },
+  "PCAR": {
+    "avgEPS5Y": 6.098,
+    "fcf": {
+      "capexPctAvg5Y": 2.26,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 22.56,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 3672.8,
+      "fcfMarginAvg5Y": 9.95,
+      "fcfMarginLatest": 12.91,
+      "fcfMaxDropPct": 3.4,
+      "fcfSeriesM": [
+        1627.6,
+        2502.0,
+        3495.0,
+        3802.2,
+        3672.8
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:02:08.928242+00:00",
+    "revenueCAGR5Y": 4.8651,
+    "schema": 5
+  },
+  "PCVX": {
+    "avgEPS5Y": -3.788,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-20T00:02:15.190560+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "PENG": {
+    "avgEPS5Y": -0.11,
+    "fcf": {
+      "capexPctAvg5Y": 1.44,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -163.5,
+      "fcfMarginAvg5Y": 2.67,
+      "fcfMarginLatest": -9.44,
+      "fcfMaxDropPct": 263.37,
+      "fcfSeriesM": [
+        84.6,
+        65.0,
+        57.8,
+        100.1,
+        -163.5
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-08-28",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:02:19.543216+00:00",
+    "revenueCAGR5Y": 5.5339,
+    "schema": 5
+  },
+  "PFG": {
+    "avgEPS5Y": 7.78,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:02:29.041440+00:00",
+    "revenueCAGR5Y": 2.0137,
+    "schema": 5
+  },
+  "PHM": {
+    "avgEPS5Y": 11.194,
+    "fcf": {
+      "capexPctAvg5Y": 0.64,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 17.06,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 1748.5,
+      "fcfMarginAvg5Y": 8.43,
+      "fcfMarginLatest": 10.1,
+      "fcfMaxDropPct": 40.32,
+      "fcfSeriesM": [
+        931.2,
+        555.8,
+        2104.6,
+        1562.2,
+        1748.5
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:02:33.378657+00:00",
+    "revenueCAGR5Y": 5.9531,
+    "schema": 5
+  },
+  "PKG": {
+    "avgEPS5Y": 9.17,
+    "fcf": {
+      "capexPctAvg5Y": 8.16,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 10.48,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 728.6,
+      "fcfMarginAvg5Y": 7.88,
+      "fcfMarginLatest": 8.11,
+      "fcfMaxDropPct": 38.31,
+      "fcfSeriesM": [
+        489.0,
+        670.8,
+        845.4,
+        521.5,
+        728.6
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:02:38.184766+00:00",
+    "revenueCAGR5Y": 3.8442,
+    "schema": 5
   },
   "PLD": {
     "avgEPS5Y": 3.81,
     "lastFetched": "2026-11-28T23:16:21.960356+00:00",
     "revenueCAGR5Y": 16.5762
+  },
+  "PLPC": {
+    "avgEPS5Y": 9.078,
+    "fcf": {
+      "capexPctAvg5Y": 4.73,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 21.66,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 33.3,
+      "fcfMarginAvg5Y": 5.07,
+      "fcfMarginLatest": 4.98,
+      "fcfMaxDropPct": 194.95,
+      "fcfSeriesM": [
+        15.2,
+        -14.4,
+        72.3,
+        52.8,
+        33.3
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:02:42.648629+00:00",
+    "revenueCAGR5Y": 6.6476,
+    "schema": 5
+  },
+  "PLXS": {
+    "avgEPS5Y": 5.498,
+    "fcf": {
+      "capexPctAvg5Y": 2.33,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": -28.9,
+      "fcfMarginAvg5Y": 2.01,
+      "fcfMarginLatest": -0.58,
+      "fcfMaxDropPct": 118.79,
+      "fcfSeriesM": [
+        -127.9,
+        61.8,
+        341.3,
+        154.0,
+        -28.9
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-10-03",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:02:47.165499+00:00",
+    "revenueCAGR5Y": 6.0342,
+    "schema": 5
+  },
+  "PNC": {
+    "avgEPS5Y": 13.934,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:02:51.182098+00:00",
+    "revenueCAGR5Y": 4.7155,
+    "schema": 5
   },
   "PNW": {
     "avgEPS5Y": 4.886,
@@ -434,10 +2755,88 @@
     "lastFetched": "2026-11-21T22:44:07.338633+00:00",
     "revenueCAGR5Y": -8.7715
   },
+  "PRU": {
+    "avgEPS5Y": 8.428,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:02:55.077676+00:00",
+    "revenueCAGR5Y": -3.8968,
+    "schema": 5
+  },
+  "QCRH": {
+    "avgEPS5Y": 6.6,
+    "fcf": null,
+    "fcfReason": "stale_latest_fy",
+    "lastFetched": "2026-12-20T00:03:01.498452+00:00",
+    "revenueCAGR5Y": 16.6591,
+    "schema": 5
+  },
+  "RBCAA": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 1.61,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 14.28,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 161.1,
+      "fcfMarginAvg5Y": 36.18,
+      "fcfMarginLatest": 38.59,
+      "fcfMaxDropPct": 32.82,
+      "fcfSeriesM": [
+        94.5,
+        151.3,
+        101.6,
+        143.2,
+        161.1
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:05.759131+00:00",
+    "revenueCAGR5Y": 7.7861,
+    "schema": 5
+  },
   "RCL": {
     "avgEPS5Y": 0.704,
     "lastFetched": "2026-11-21T22:44:08.500553+00:00",
     "revenueCAGR5Y": 2.4755
+  },
+  "RDDT": {
+    "avgEPS5Y": -1.255,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(4)",
+    "lastFetched": "2026-12-20T00:03:13.889840+00:00",
+    "revenueCAGR5Y": 48.9345,
+    "schema": 5
+  },
+  "RJF": {
+    "avgEPS5Y": 9.372,
+    "fcf": {
+      "capexPctAvg5Y": 1.2,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 2380.0,
+      "fcfMarginAvg5Y": 2.44,
+      "fcfMarginLatest": 13.57,
+      "fcfMaxDropPct": 100.0,
+      "fcfSeriesM": [
+        -19.0,
+        -3687.0,
+        1950.0,
+        2246.0,
+        2380.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-09-30",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:17.773028+00:00",
+    "revenueCAGR5Y": 11.5976,
+    "schema": 5
   },
   "RL": {
     "avgEPS5Y": 10.416,
@@ -454,35 +2853,349 @@
     "lastFetched": "2026-11-21T22:44:11.661870+00:00",
     "revenueCAGR5Y": 11.4068
   },
+  "ROK": {
+    "avgEPS5Y": 9.682,
+    "fcf": {
+      "capexPctAvg5Y": 2.28,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 25.67,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 1701.0,
+      "fcfMarginAvg5Y": 13.02,
+      "fcfMarginLatest": 18.92,
+      "fcfMaxDropPct": 47.34,
+      "fcfSeriesM": [
+        682.0,
+        1213.5,
+        639.0,
+        1358.0,
+        1701.0
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-09-30",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:22.104714+00:00",
+    "revenueCAGR5Y": 3.7425,
+    "schema": 5
+  },
+  "ROST": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 3.44,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 16.93,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 2207.6,
+      "fcfMarginAvg5Y": 7.57,
+      "fcfMarginLatest": 9.7,
+      "fcfMaxDropPct": 12.34,
+      "fcfSeriesM": [
+        1181.0,
+        1035.3,
+        1751.7,
+        1636.9,
+        2207.6
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-01-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:27.626004+00:00",
+    "revenueCAGR5Y": 4.7223,
+    "schema": 5
+  },
   "RRR": {
     "avgEPS5Y": 2.958,
-    "lastFetched": "2026-11-22T23:09:15.868694+00:00",
-    "revenueCAGR5Y": 5.5945
+    "fcf": {
+      "capexPctAvg5Y": 18.92,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": -14.7,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 290.5,
+      "fcfMarginAvg5Y": 12.59,
+      "fcfMarginLatest": 14.44,
+      "fcfMaxDropPct": 196.04,
+      "fcfSeriesM": [
+        548.7,
+        213.6,
+        -205.2,
+        264.4,
+        290.5
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:31.718053+00:00",
+    "revenueCAGR5Y": 5.5945,
+    "schema": 5
+  },
+  "RUSHA": {
+    "avgEPS5Y": 3.698,
+    "fcf": {
+      "capexPctAvg5Y": 4.45,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 16.0,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 462.0,
+      "fcfMarginAvg5Y": 2.68,
+      "fcfMarginLatest": 6.21,
+      "fcfMaxDropPct": 242.52,
+      "fcfSeriesM": [
+        255.2,
+        51.3,
+        -73.2,
+        186.5,
+        462.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:35.562009+00:00",
+    "revenueCAGR5Y": 9.739,
+    "schema": 5
   },
   "SAIA": {
     "avgEPS5Y": 11.834,
-    "lastFetched": "2026-11-21T22:44:13.742822+00:00",
-    "revenueCAGR5Y": 5.0231
+    "fcf": {
+      "capexPctAvg5Y": 18.2,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": -27.11,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 27.3,
+      "fcfMarginAvg5Y": -0.14,
+      "fcfMarginLatest": 0.85,
+      "fcfMaxDropPct": 433.07,
+      "fcfSeriesM": [
+        96.8,
+        105.6,
+        138.1,
+        -459.9,
+        27.3
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:39.875963+00:00",
+    "revenueCAGR5Y": 9.0303,
+    "schema": 5
+  },
+  "SLB": {
+    "avgEPS5Y": 2.416,
+    "fcf": {
+      "capexPctAvg5Y": 5.33,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 8.11,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 4795.0,
+      "fcfMarginAvg5Y": 12.65,
+      "fcfMarginLatest": 13.43,
+      "fcfMaxDropPct": 40.11,
+      "fcfSeriesM": [
+        3510.0,
+        2102.0,
+        4698.0,
+        4671.0,
+        4795.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:50.419493+00:00",
+    "revenueCAGR5Y": 11.7108,
+    "schema": 5
+  },
+  "SNA": {
+    "avgEPS5Y": 17.84,
+    "fcf": {
+      "capexPctAvg5Y": 1.65,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 2.92,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 1005.7,
+      "fcfMarginAvg5Y": 18.83,
+      "fcfMarginLatest": 19.51,
+      "fcfMaxDropPct": 34.08,
+      "fcfSeriesM": [
+        896.5,
+        591.0,
+        1059.2,
+        1134.0,
+        1005.7
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-01-03",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:03:55.746037+00:00",
+    "revenueCAGR5Y": 1.5811,
+    "schema": 5
   },
   "SO": {
     "avgEPS5Y": 3.406,
     "lastFetched": "2026-11-21T22:44:14.865247+00:00",
     "revenueCAGR5Y": 6.3375
   },
+  "SRCE": {
+    "avgEPS5Y": 5.268,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-20T00:04:01.871129+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
   "SRE": {
     "avgEPS5Y": 3.456,
-    "lastFetched": "2026-11-21T22:44:15.859347+00:00",
-    "revenueCAGR5Y": 1.6041
+    "fcf": {
+      "capexPctAvg5Y": 53.22,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -6047.0,
+      "fcfMarginAvg5Y": -24.11,
+      "fcfMarginLatest": -44.13,
+      "fcfMaxDropPct": 100.0,
+      "fcfSeriesM": [
+        -1173.0,
+        -4215.0,
+        -2179.0,
+        -3308.0,
+        -6047.0
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:04:06.704690+00:00",
+    "revenueCAGR5Y": 1.6041,
+    "schema": 5
+  },
+  "STBA": {
+    "avgEPS5Y": 3.382,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-20T00:04:13.115576+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "STLD": {
+    "avgEPS5Y": 13.79,
+    "fcf": {
+      "capexPctAvg5Y": 6.85,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": -19.56,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 501.5,
+      "fcfMarginAvg5Y": 7.0,
+      "fcfMarginLatest": 2.76,
+      "fcfMaxDropPct": 101.26,
+      "fcfSeriesM": [
+        1197.9,
+        3551.5,
+        1862.0,
+        -23.5,
+        501.5
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:04:17.648900+00:00",
+    "revenueCAGR5Y": -0.3169,
+    "schema": 5
   },
   "STRA": {
     "avgEPS5Y": 3.442,
     "lastFetched": "2026-11-22T23:09:18.255231+00:00",
     "revenueCAGR5Y": 31.2431
   },
+  "STRL": {
+    "avgEPS5Y": 5.544,
+    "fcf": {
+      "capexPctAvg5Y": 3.39,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 34.06,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 362.7,
+      "fcfMarginAvg5Y": 14.42,
+      "fcfMarginLatest": 14.57,
+      "fcfMaxDropPct": 12.85,
+      "fcfSeriesM": [
+        112.3,
+        158.2,
+        414.2,
+        416.1,
+        362.7
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:04:22.567040+00:00",
+    "revenueCAGR5Y": 15.189,
+    "schema": 5
+  },
+  "STT": {
+    "avgEPS5Y": 7.514,
+    "fcf": {
+      "capexPctAvg5Y": 6.86,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 10843.0,
+      "fcfMarginAvg5Y": -0.44,
+      "fcfMarginLatest": 77.76,
+      "fcfMaxDropPct": 101.12,
+      "fcfSeriesM": [
+        -7521.0,
+        11220.0,
+        -126.0,
+        -14136.0,
+        10843.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:04:26.357327+00:00",
+    "revenueCAGR5Y": 3.7666,
+    "schema": 5
+  },
   "SUPN": {
     "avgEPS5Y": 0.536,
     "lastFetched": "2026-11-21T22:44:16.915606+00:00",
     "revenueCAGR5Y": 27.7492
+  },
+  "SYBT": {
+    "avgEPS5Y": 3.698,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(3)",
+    "lastFetched": "2026-12-20T00:04:32.717911+00:00",
+    "revenueCAGR5Y": -0.3798,
+    "schema": 5
+  },
+  "SYF": {
+    "avgEPS5Y": 7.302,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:04:38.875067+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
   },
   "TBBK": {
     "avgEPS5Y": 3.37,
@@ -494,10 +3207,72 @@
     "lastFetched": "2026-11-22T23:09:19.369786+00:00",
     "revenueCAGR5Y": -48.7824
   },
+  "TCBK": {
+    "avgEPS5Y": 3.69,
+    "fcf": {
+      "capexPctAvg5Y": 8.64,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -0.21,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 127.9,
+      "fcfMarginAvg5Y": 265.07,
+      "fcfMarginLatest": 239.37,
+      "fcfMaxDropPct": 21.53,
+      "fcfSeriesM": [
+        129.0,
+        159.3,
+        134.0,
+        105.2,
+        127.9
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:04:43.803251+00:00",
+    "revenueCAGR5Y": 5.0127,
+    "schema": 5
+  },
   "TDY": {
     "avgEPS5Y": 16.232,
     "lastFetched": "2026-11-21T22:44:19.196113+00:00",
     "revenueCAGR5Y": 5.2449
+  },
+  "TER": {
+    "avgEPS5Y": 3.854,
+    "fcf": {
+      "capexPctAvg5Y": 5.75,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -17.36,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 450.4,
+      "fcfMarginAvg5Y": 17.21,
+      "fcfMarginLatest": 14.12,
+      "fcfMaxDropPct": 57.07,
+      "fcfSeriesM": [
+        965.9,
+        414.7,
+        425.6,
+        474.1,
+        450.4
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:04:47.481320+00:00",
+    "revenueCAGR5Y": -3.6585,
+    "schema": 5
+  },
+  "TFC": {
+    "avgEPS5Y": 2.998,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-20T00:04:54.819780+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
   },
   "TJX": {
     "avgEPS5Y": 3.732,
@@ -519,15 +3294,104 @@
     "lastFetched": "2026-11-21T22:44:22.539497+00:00",
     "revenueCAGR5Y": 14.4138
   },
+  "TROW": {
+    "avgEPS5Y": 1.9533,
+    "fcf": {
+      "capexPctAvg5Y": 4.25,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -17.63,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1479.2,
+      "fcfMarginAvg5Y": 25.34,
+      "fcfMarginLatest": 20.22,
+      "fcfMaxDropPct": 57.06,
+      "fcfSeriesM": [
+        3212.9,
+        2121.8,
+        911.2,
+        1262.2,
+        1479.2
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:04:59.431002+00:00",
+    "revenueCAGR5Y": -1.1845,
+    "schema": 5
+  },
   "TSN": {
     "avgEPS5Y": 2.382,
     "lastFetched": "2026-11-21T22:44:23.533313+00:00",
     "revenueCAGR5Y": 1.4405
   },
+  "TT": {
+    "avgEPS5Y": null,
+    "fcf": {
+      "capexPctAvg5Y": 1.75,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 19.79,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 2811.5,
+      "fcfMarginAvg5Y": 11.25,
+      "fcfMarginLatest": 13.19,
+      "fcfMaxDropPct": 11.21,
+      "fcfSeriesM": [
+        1365.3,
+        1212.2,
+        2088.9,
+        2775.0,
+        2811.5
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:05:11.477041+00:00",
+    "revenueCAGR5Y": 10.8209,
+    "schema": 5
+  },
+  "TTMI": {
+    "avgEPS5Y": 0.69,
+    "fcf": {
+      "capexPctAvg5Y": 6.52,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": null,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": -0.7,
+      "fcfMarginAvg5Y": 2.86,
+      "fcfMarginLatest": -0.02,
+      "fcfMaxDropPct": 101.34,
+      "fcfSeriesM": [
+        94.7,
+        170.0,
+        27.0,
+        51.2,
+        -0.7
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-29",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:05:15.861510+00:00",
+    "revenueCAGR5Y": 8.9271,
+    "schema": 5
+  },
   "TTWO": {
     "avgEPS5Y": -10.532,
     "lastFetched": "2026-11-22T23:09:21.609378+00:00",
     "revenueCAGR5Y": null
+  },
+  "TWLO": {
+    "avgEPS5Y": -3.66,
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(4)",
+    "lastFetched": "2026-12-20T00:05:21.068649+00:00",
+    "revenueCAGR5Y": 15.556,
+    "schema": 5
   },
   "TXT": {
     "avgEPS5Y": 4.262,
@@ -539,10 +3403,150 @@
     "lastFetched": "2026-11-22T23:09:22.602599+00:00",
     "revenueCAGR5Y": 31.3882
   },
+  "UBSI": {
+    "avgEPS5Y": 2.872,
+    "fcf": null,
+    "fcfReason": "stale_latest_fy",
+    "lastFetched": "2026-12-20T00:05:27.451285+00:00",
+    "revenueCAGR5Y": 6.8105,
+    "schema": 5
+  },
+  "UCTT": {
+    "avgEPS5Y": -0.122,
+    "fcf": {
+      "capexPctAvg5Y": 3.38,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": -43.7,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 15.3,
+      "fcfMarginAvg5Y": 1.86,
+      "fcfMarginLatest": 0.74,
+      "fcfMaxDropPct": 134.73,
+      "fcfSeriesM": [
+        152.3,
+        -52.9,
+        60.1,
+        1.5,
+        15.3
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-26",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:05:32.764737+00:00",
+    "revenueCAGR5Y": -0.5711,
+    "schema": 5
+  },
+  "UFCS": {
+    "avgEPS5Y": 0.356,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:05:36.792662+00:00",
+    "revenueCAGR5Y": 6.786,
+    "schema": 5
+  },
+  "UMBF": {
+    "avgEPS5Y": 8.312,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-20T00:05:42.905533+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
+  "UNH": {
+    "avgEPS5Y": 18.372,
+    "fcf": {
+      "capexPctAvg5Y": 0.86,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -5.18,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 16075.0,
+      "fcfMarginAvg5Y": 5.96,
+      "fcfMarginLatest": 3.59,
+      "fcfMaxDropPct": 22.36,
+      "fcfSeriesM": [
+        19889.0,
+        23404.0,
+        25682.0,
+        20705.0,
+        16075.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:05:46.623567+00:00",
+    "revenueCAGR5Y": 11.6911,
+    "schema": 5
+  },
   "UPS": {
     "avgEPS5Y": 9.798,
     "lastFetched": "2026-11-22T23:09:24.035813+00:00",
     "revenueCAGR5Y": 4.4055
+  },
+  "URBN": {
+    "avgEPS5Y": 3.44,
+    "fcf": {
+      "capexPctAvg5Y": 4.26,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 34.28,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 315.0,
+      "fcfMarginAvg5Y": 3.57,
+      "fcfMarginLatest": 5.11,
+      "fcfMaxDropPct": 158.61,
+      "fcfSeriesM": [
+        96.9,
+        -56.8,
+        309.8,
+        320.3,
+        315.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-01-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:05:51.131347+00:00",
+    "revenueCAGR5Y": 7.8988,
+    "schema": 5
+  },
+  "USB": {
+    "avgEPS5Y": 4.094,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:05:54.852914+00:00",
+    "revenueCAGR5Y": 3.4256,
+    "schema": 5
+  },
+  "USLM": {
+    "avgEPS5Y": 3.842,
+    "fcf": {
+      "capexPctAvg5Y": 12.96,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 41.14,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 102.3,
+      "fcfMarginAvg5Y": 21.72,
+      "fcfMarginLatest": 27.44,
+      "fcfMaxDropPct": 0.0,
+      "fcfSeriesM": [
+        25.8,
+        37.5,
+        58.0,
+        98.6,
+        102.3
+      ],
+      "fcfUpYears": 4,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:05:59.702137+00:00",
+    "revenueCAGR5Y": 18.4639,
+    "schema": 5
   },
   "UTHR": {
     "avgEPS5Y": 19.474,
@@ -551,8 +3555,38 @@
   },
   "VC": {
     "avgEPS5Y": 8.722,
-    "lastFetched": "2026-11-22T23:09:25.250646+00:00",
-    "revenueCAGR5Y": 7.9668
+    "fcf": null,
+    "fcfReason": "fcf_years_insufficient(2)",
+    "lastFetched": "2026-12-20T00:06:05.051082+00:00",
+    "revenueCAGR5Y": 7.9668,
+    "schema": 5
+  },
+  "VICR": {
+    "avgEPS5Y": 1.154,
+    "fcf": {
+      "capexPctAvg5Y": 9.73,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 105.52,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 119.2,
+      "fcfMarginAvg5Y": 7.13,
+      "fcfMarginLatest": 26.34,
+      "fcfMaxDropPct": 713.9,
+      "fcfSeriesM": [
+        6.7,
+        -41.0,
+        41.1,
+        27.2,
+        119.2
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:06:09.536719+00:00",
+    "revenueCAGR5Y": 5.9423,
+    "schema": 5
   },
   "VMC": {
     "avgEPS5Y": 6.254,
@@ -566,18 +3600,56 @@
   },
   "VRT": {
     "avgEPS5Y": 1.234,
-    "lastFetched": "2026-11-21T22:44:27.531774+00:00",
-    "revenueCAGR5Y": null
+    "fcf": {
+      "capexPctAvg5Y": 2.02,
+      "fcfAllPositive": false,
+      "fcfCAGR5Y": 96.61,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 1887.4,
+      "fcfMarginAvg5Y": 8.33,
+      "fcfMarginLatest": 18.45,
+      "fcfMaxDropPct": 308.87,
+      "fcfSeriesM": [
+        126.3,
+        -263.8,
+        765.9,
+        1135.2,
+        1887.4
+      ],
+      "fcfUpYears": 3,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:06:14.581886+00:00",
+    "revenueCAGR5Y": 19.6098,
+    "schema": 5
   },
   "VST": {
     "avgEPS5Y": 1.362,
     "lastFetched": "2026-11-22T23:09:27.771646+00:00",
     "revenueCAGR5Y": 10.0871
   },
+  "WABC": {
+    "avgEPS5Y": 4.708,
+    "fcf": null,
+    "fcfReason": "no_revenue",
+    "lastFetched": "2026-12-20T00:06:20.931026+00:00",
+    "revenueCAGR5Y": null,
+    "schema": 5
+  },
   "WEC": {
     "avgEPS5Y": 4.484,
     "lastFetched": "2026-11-21T22:44:28.667901+00:00",
     "revenueCAGR5Y": 4.1907
+  },
+  "WFC": {
+    "avgEPS5Y": 4.962,
+    "fcf": null,
+    "fcfReason": "no_capex",
+    "lastFetched": "2026-12-20T00:06:27.039437+00:00",
+    "revenueCAGR5Y": -1.2249,
+    "schema": 5
   },
   "WFRD": {
     "avgEPS5Y": 2.454,
@@ -599,6 +3671,68 @@
     "lastFetched": "2026-11-28T23:16:26.787295+00:00",
     "revenueCAGR5Y": 2.9768
   },
+  "WSFS": {
+    "avgEPS5Y": 4.616,
+    "fcf": null,
+    "fcfReason": "stale_latest_fy",
+    "lastFetched": "2026-12-20T00:06:33.588041+00:00",
+    "revenueCAGR5Y": 20.6113,
+    "schema": 5
+  },
+  "WSM": {
+    "avgEPS5Y": 9.564,
+    "fcf": {
+      "capexPctAvg5Y": 3.09,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -2.01,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 1055.5,
+      "fcfMarginAvg5Y": 13.89,
+      "fcfMarginLatest": 13.52,
+      "fcfMaxDropPct": 38.96,
+      "fcfSeriesM": [
+        1144.6,
+        698.7,
+        1491.8,
+        1138.7,
+        1055.5
+      ],
+      "fcfUpYears": 1,
+      "fcfYoYCount": 4,
+      "latestFY": "2026-02-01",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:06:37.973641+00:00",
+    "revenueCAGR5Y": -1.3588,
+    "schema": 5
+  },
+  "WTFC": {
+    "avgEPS5Y": 9.378,
+    "fcf": {
+      "capexPctAvg5Y": 25.25,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": -5.39,
+      "fcfLatestGtOldest": false,
+      "fcfLatestM": 860.4,
+      "fcfMarginAvg5Y": 403.86,
+      "fcfMarginLatest": 323.9,
+      "fcfMaxDropPct": 47.19,
+      "fcfSeriesM": [
+        1073.8,
+        1321.6,
+        698.0,
+        635.5,
+        860.4
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:06:42.612728+00:00",
+    "revenueCAGR5Y": 6.4115,
+    "schema": 5
+  },
   "WWD": {
     "avgEPS5Y": 5.836,
     "lastFetched": "2026-11-21T22:44:32.981006+00:00",
@@ -618,5 +3752,32 @@
     "avgEPS5Y": 2.1867,
     "lastFetched": "2026-11-21T22:44:36.206875+00:00",
     "revenueCAGR5Y": 5.6857
+  },
+  "ZION": {
+    "avgEPS5Y": 5.578,
+    "fcf": {
+      "capexPctAvg5Y": 23.71,
+      "fcfAllPositive": true,
+      "fcfCAGR5Y": 22.48,
+      "fcfLatestGtOldest": true,
+      "fcfLatestM": 952.0,
+      "fcfMarginAvg5Y": 143.13,
+      "fcfMarginLatest": 143.81,
+      "fcfMaxDropPct": 39.69,
+      "fcfSeriesM": [
+        423.0,
+        1280.0,
+        772.0,
+        1051.0,
+        952.0
+      ],
+      "fcfUpYears": 2,
+      "fcfYoYCount": 4,
+      "latestFY": "2025-12-31",
+      "years": 5
+    },
+    "lastFetched": "2026-12-20T00:06:46.577421+00:00",
+    "revenueCAGR5Y": 3.5852,
+    "schema": 5
   }
 }
